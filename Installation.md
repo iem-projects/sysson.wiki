@@ -56,7 +56,7 @@ When sbt successfully finishes, you have a self-contained executable jar file `S
 
 ### Getting a Binary
 
-We also provide a readily compiled binary for all platforms at [Bintray](https://bintray.com/sciss/generic/SysSon/). After downloading, you find the executable jar file `SysSon.jar`.
+We also provide a readily compiled binary for all platforms at the [GitHub Releases Page](https://github.com/iem-projects/sysson/releases/tag/v0.8.0). After downloading and un-zipping, you find the executable jar file `SysSon.jar`.
 
 ### Running
 
