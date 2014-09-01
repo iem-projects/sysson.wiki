@@ -11,9 +11,10 @@ We use near surface temperature data in monthly means (one value/ month) over 15
 - ZON_tas_Amon_MPI-ESM-LR_historical_r1i1p1_185001-200512.nc
 - ZON_tas_Amon_MPI-ESM-LR_rcp45_r1i1p1_200601-230012.nc
 
+Precipitation:
+
 We use precipitation data in monthly means (one value/ month) over 156 years in the past (1850 - 2005) and 295 years in the future (2006 - 2300). The first two files include 73 latitudes, and 144 longitudes, and the second two(zonal data) with only 18 latitudes.
 
-Precipitation:
 - 25_pr_Amon_MPI-ESM-LR_historical_r1i1p1_185001-200512.nc
 - 25_pr_Amon_MPI-ESM-LR_rcp45_r1i1p1_200601-230012.nc
 - ZON_pr_Amon_MPI-ESM-LR_historical_r1i1p1_185001-200512.nc
@@ -37,4 +38,3 @@ Audio files:
 Sonification Patches:
 
 Discussion and Conclusion:
-
