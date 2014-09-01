@@ -22,6 +22,8 @@ You can verify the Java version by opening a shell/terminal and execute
 
 For the real-time sound synthesis, ScalaCollider uses the SuperCollider server. See the [official website](http://supercollider.sf.net/) for download and installation instruction. We recommend SuperCollider 3.6.0 or newer.
 
+__Note OS X Users:__ We have seen various problems with SuperCollider 3.6.6, especially on Snow Leopard (OS X 10.6). We highly recommend using 3.6.5 instead.
+
 ### Building from Source
 
 Building SysSon from source is simple: just clone the repository and run the sbt build tool. It will download all necessary dependencies, including Scala itself.
@@ -54,17 +56,29 @@ The first time you run this, it will take a while, because the only bit on your 
 
 When sbt successfully finishes, you have a self-contained executable jar file `SysSon.jar` in your installation directory.
 
+On __OS X__, alternatively an application bundle can be created via
+
+    ./sbt appbundle
+
+(This requires that you have developer tools installed. If it doesn't work, fall back to the `assembly` task).
+
 ### Getting a Binary
 
-We also provide a readily compiled binary for all platforms at the [GitHub Releases Page](https://github.com/iem-projects/sysson/releases/tag/v0.8.0). After downloading and un-zipping, you find the executable jar file `SysSon.jar`.
+We also provide a readily compiled binary for all platforms at the [GitHub Releases Page](https://github.com/iem-projects/sysson/releases/tag/v0.8.0). After downloading and un-zipping, you find the executable jar file `SysSon.jar`. __TODO: NEW BINARY VERSION PENDING__
 
 ### Running
 
 From a shell, you can run the application like this:
 
-    java -jar SysSon.jar
+    java -Xmx1024m -jar SysSon.jar
 
-On OS X, you can simply just double-click on that file from the Finder. On Linux and Windows, it depends on your system settings whether double-clicking on the jar file will run the program or launch an archive manager (jar files are a form of zip archives). On Linux, have a look at `SysSon.desktop`. For standard desktop managers such as GNOME or KDE, you can simply copy that file:
+These settings are fine for Java 7. If your system defaults __Java 6__ (mostly OS X), you __must increase the memory settings__. The following is probably an overkill but has proven to work flawlessly:
+
+    java -Xms2048m -Xmx2048m -XX:PermSize=256m -XX:MaxPermSize=512m -server -jar SysSon.jar
+
+Starting from a desktop depends on the platform:
+
+__On Linux__, have a look at `SysSon.desktop` for a clickable dock icon. For standard desktop managers such as GNOME or KDE, you can simply copy that file:
 
     cp SysSon.desktop ~/.local/share/applications/
 
@@ -73,3 +87,5 @@ On OS X, you can simply just double-click on that file from the Finder. On Linux
     vi ~/.local/share/applications/SysSon.desktop
 
 Adjust the paths in the lines starting with `Exec` and `Icon` to reflect the actual installation location on your computer. You should then be able to add SysSon to your desktop manager's dock.
+
+__On OS X__, you can use the application bundle `SysSon.app` if provided.
