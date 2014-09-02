@@ -16,3 +16,13 @@ Tasks:
 
 - Atmospheric variability patterns (e.g., ENSO, QBO) in current RO observations and  comparison to AMIP model data
 
+Brainstorming:
+
+Description of Sonification approach:
+
+Audio files:
+
+Sonification Patches:
+
+Discussion and Conclusion:
+
