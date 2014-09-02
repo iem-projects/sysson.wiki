@@ -1,3 +1,4 @@
+Participants:
 
 Data Files:
 
@@ -11,3 +12,13 @@ climate model data - future projections for temperature and humidity (zonal and 
 Task: 
  
 - Atmospheric variability patterns in climate model projections (e.g., Monsoon)
+
+Brainstorming:
+
+Description of Sonification approach:
+
+Audio files:
+
+Sonification Patches:
+
+Discussion and Conclusion:
