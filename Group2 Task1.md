@@ -1,5 +1,8 @@
 Participants:
 
+- Visda
+- Robert
+- Hanns holger
 - Tony
 - Doon
 - Georg
@@ -7,9 +10,8 @@ Participants:
 - Andrea
 - Sarayana
 - Holger
-- Robert
-- Hanns holger
-- Visda
+
+
 
 Data file(s): 
 
