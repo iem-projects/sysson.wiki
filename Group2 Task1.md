@@ -1,17 +1,7 @@
 Participants:
 
-- Visda
-- Robert
-- Hanns holger
-- Tony
-- Doon
-- Georg
-- Martin
-- Andrea
-- Sarayana
-- Holger
-
-
+- Sonification: Visda, Robert, Hanns holger, Tony, Doon, Holger
+- Climate Science: Georg, Martin, Andrea, Satya
 
 Data file(s): 
 
@@ -43,6 +33,22 @@ scanning temperature data and precipitation data and listen to both simultaneous
 - compare the zonal data sets to full data sets
  
 Brainstorming:
+
+Decisions made: 
+- Physical time = sonification time
+- we restrict ourselves to smaller regions
+- panning from left to right
+- parameterizing granular synthesis
+
+mapping strategy:
+- pitch + amplitude: precipitation level
+- density : fix
+- upward glissando for north, downward glissando south
+- panorama: for east - west
+- noise gate to display only data above a certain threshold
+(you need to calculate this anomaly depending on your grid)
+
+
 
 Description of Sonification approach:
 
