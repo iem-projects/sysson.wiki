@@ -64,7 +64,7 @@ On __OS X__, alternatively an application bundle can be created via
 
 ### Getting a Binary
 
-We also provide a readily compiled binary for all platforms at the [GitHub Releases Page](https://github.com/iem-projects/sysson/releases/tag/v0.8.0). After downloading and un-zipping, you find the executable jar file `SysSon.jar`. __TODO: NEW BINARY VERSION PENDING__
+We also provide a readily compiled binary for all platforms at the [GitHub Releases Page](https://github.com/iem-projects/sysson/releases/tag/v0.9.0). After downloading and un-zipping, you find the executable jar file `SysSon.jar`, a launcher script `SysSon.command` or an OS X application `SysSon.app`.
 
 ### Running
 
