@@ -1,3 +1,11 @@
+Date: 04/Sep/14; morning session
+
+People:
+
+- Georg Herzog
+- Lukas Brunner
+- Hanns Holger Rutz
+
 Code Snippets:
 
 - [Calculate Anomalies RO-Data Ta](https://gist.github.com/Sciss/adcaf182c544263dc79c)
