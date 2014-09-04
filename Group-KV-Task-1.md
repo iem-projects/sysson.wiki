@@ -3,8 +3,8 @@ Participants:
 - Paul
 - Riccardo
 - Lukas
-Thomas
-Shelly
+- Thomas
+- Shelly
 
 Data file(s): 
 
