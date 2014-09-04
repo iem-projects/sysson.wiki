@@ -1,10 +1,4 @@
 Participants:
-- Kathi
-- Paul
-- Riccardo
-- Lukas
-Thomas
-Shelly
 
 Data file(s): 
 
