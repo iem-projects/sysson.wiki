@@ -1,11 +1,6 @@
-Group
+Participants: Robert, Martin, Holger, Kathi
 
-Robert
-Martin
-Holger
-Kathi
-
-brainstorming
+Brainstorming
 
 el nino
 region:
@@ -82,8 +77,6 @@ Compare wind patterns in upper and lower atmosphere.
 - Combine Eastward and Northward wind 
 - Represent the spatial characteristic of the data by your sonification 
  
-Brainstorming:
-
 Description of Sonification approach:
 
 Audio files:
