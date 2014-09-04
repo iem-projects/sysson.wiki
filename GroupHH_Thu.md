@@ -13,3 +13,4 @@ Code Snippets:
 - [Plot Time Series and Anomalies](https://gist.github.com/Sciss/32cd45705f2af13cca8f)
 - [Plot Time Series of Pres/Lat Slice](https://gist.github.com/Sciss/48a424a4d1ff9e7d23b4)
 - [Check Norm Buffer File](https://gist.github.com/Sciss/e888e27882c238a1da86)
+- __[QBO - Sonification Patch](https://gist.github.com/Sciss/991dc8cce241ab76150a)__
