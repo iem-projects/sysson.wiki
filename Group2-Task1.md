@@ -1,9 +1,11 @@
 Participants:
 
-- Sonification: Visda, Robert, Hanns holger, Tony, Doon, Holger
+- Sonification: Visda, Robert, Hanns Holger, Tony, Doon, Holger
 - Climate Science: Georg, Martin, Andrea, Satya
 
-Data file(s): 
+Data file(s):
+
+- `25_pr_Amon_MPI-ESM-LR_historical_r1i1p1_185001-200512.nc` 
 
 Temperature:
 
@@ -55,5 +57,8 @@ Description of Sonification approach:
 Audio files:
 
 Sonification Patches:
+
+- [Precipitation Grain Space](https://gist.github.com/Sciss/65a7c54ce896026519c7)
+- [Preparation: Create Sine Tone File](https://gist.github.com/Sciss/aa42d6f8dda7fe40a253)
 
 Discussion and Conclusion:
