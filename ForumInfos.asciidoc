@@ -3,6 +3,7 @@
 ## Configuring specific repo clones to be able to push back
 
 - https://help.github.com/articles/setting-your-username-in-git
+- `git config --global core.editor vi` - por favor!
 
 ## Network
 
