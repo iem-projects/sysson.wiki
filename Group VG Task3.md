@@ -16,16 +16,16 @@ RCP85
 
 
 Task:
+climate model data - future projections for temperature (zonal and 2.5deg x 2.5 deg):
 
-Compare different models using temperature data with two different scenarios (RCP4.5, and RCP8.5)
+Atmospheric variability patterns in climate model projections (e.g., Monsoon)
 
-- We used data from three different sources for two different scenarios. RCP4.5 is a more moderate scenario and RCP8.5 has heavy changes.
+Brainstorming:
+We used data from three different sources for two different scenarios. RCP4.5 is a more moderate scenario and RCP8.5 has heavy changes.
 - Data is selected from 2006 - 2100
 - The resolution is 2,5*2,5 degrees.
 - We use only one pressure level (17) for ease of comparison.
 - We only use zonal data because global data is too big to read for such a task and compare.
-
-Brainstorming:
 
 Some problems that we ran into is that within such a small data sets we are not sure if the difference between the two models is hearable at all. Since we were not sure if it's the problem from our sound synthesis patch or from data reading, it was a challenge to know where the problem comes from?!
 Another challenge we ran into was not having envelop ugen in ScalaCollider.
