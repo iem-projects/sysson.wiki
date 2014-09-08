@@ -1,0 +1,19 @@
+# Working on the Linux PC
+
+## Configuring specific repo clones to be able to push back
+
+- https://help.github.com/articles/setting-your-username-in-git
+
+## Network
+
+Currently in DHCP mode. Needs fixed IP in the exhibition. If network doesn't come up, change to `su` and run `ifup eth1`.
+
+## MADI interface
+
+- `hdspmixer`
+- `alsamixer` -> <tt>F6</tt> to change to MADI card. In all channels view, on the very right hand side, find `Master`, should be in `System Clock Mode [Master]`.
+
+## Directories
+
+- `~/Documents/devel` - root of source repositories
+- `~/sysson` - root of workspaces and data
