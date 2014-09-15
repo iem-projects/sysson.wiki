@@ -81,12 +81,12 @@ Sonification Patches:
 
 Discussion and Conclusion:
 
+```scala
 // graph function source code
 
 val tas = Var("tas")
 val dTim = Dim(tas, "time")
 val density = UserValue("density", 20).kr
-
 
 val dLat = Dim(tas, "lat")
 val dLon = Dim(tas, "lon")
@@ -103,11 +103,9 @@ val yClick = UserValue("Year click volume", 1).kr
 
 val envBuf = Buffer("env")
 
-
 // unroll time
 val dp = dTim.play(freq)
 val dpP = dTimP.play(freq)
-
 
 // scaling
 //val minTas = 198
@@ -133,7 +131,6 @@ nLat.poll(0, "nLat")
 nLon.poll(0, "nLon")
 // scan fn
 //val scan = LFSaw.ar(freq).linlin(-1,1,0,1)
-
 
 // sample
 val trig = Dust.ar(density)
@@ -162,13 +159,10 @@ val grainLen = 0.025
 val tasSnd = GrainSin.ar(2, trig, 0.15, tasv,
          lon.linlin(0, nLon, -1,1), maxGrains = 2048) * 0.03
 
-
-
 val prSnd =  (GrainSin.ar(2, trig2, (prv.linlin(minPr, maxPr, 0.001,
 0.3)), prf,
          lon.linlin(0, nLon, -1,1), envBuf = envBuf, maxGrains = 2048)
 * 0.05)
-
 
 //val pano = DelayN.ar(Pan2.ar(RHPF.ar(trig, tasv, 0.1) * 0.1,
 lon.linlin(0, nLon, -1,1)), grainLen * 0.15 )
@@ -178,3 +172,4 @@ val rev = GVerb.ar((tasSnd + prSnd + pano) * 0.01)
 output := tasSnd + prSnd + pano + rev + ((RHPF.ar(Impulse.ar(freq) *
 mClick, 2000, 0.1) + RHPF.ar(Impulse.ar(freq/12) * yClick, 2000, 0.1)) *
 0.3)
+```
