@@ -75,3 +75,53 @@ Discussion and Conclusion:
 
 - might be a coarse resolution, therefore the sound didnt expect our expectations...
 - strangly, in darwin again the temperature difference is so small
+
+```scala
+// graph function source code
+
+val v = Var("rain")
+val tas = Var("temp")
+
+val t = Dim(v, "time")
+val p = Dim(v, "pan")
+val f = Dim(v, "freq")
+
+val tas_t = Dim(tas, "time")
+val tas_p = Dim(tas, "pan")
+val tas_f = Dim(tas, "freq")
+
+val speed = UserValue("speed", 1).kr
+
+val tt = t.play(speed)
+
+val x = v.play(tt)
+val fr = f.values
+val pa = p.values
+
+val y = tas.play(tt)
+val fr_2 = tas_f.values
+val pa_2 = tas_p.values
+
+val den = x.linlin(0, 6*10.pow(-4), 0, 1000)
+val freq = fr.linlin(20, 30, 5000, 5000)
+val pos = pa.linlin(Reduce.min(pa), Reduce.max(pa), -1, 1)
+
+val freq_2 = y.linexp(Reduce.min(y).poll(0), Reduce.max(y).poll(0), 300, 2000)
+val pos_2 = pa_2.linlin(Reduce.min(pa_2), Reduce.max(pa_2), -1, 1)
+
+//val freq = UserValue("freq", 1000).kr
+val amp = UserValue("amp", 0.1).kr
+// val density = UserValue("dens", 100).kr
+
+val sig = Resonz.ar(Dust.ar(den), freq, amp)
+val pan = Pan2.ar(sig, pos)
+
+val sigs = SinOsc.ar(freq_2, amp) * 0.05
+val pans = Pan2.ar(sigs, pos_2)
+//val pan_2 = Pan2.ar(sig_2, pos_2)
+
+
+val mix = Mix(pan + pans)
+
+output := mix  
+```
