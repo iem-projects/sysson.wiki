@@ -17,7 +17,7 @@ how to display a vectorial value?
 
 - (technical problems... ended the session)
 
-``` //scala
+```scala
 // graph function source code
 
 val ns = Var("NS")
