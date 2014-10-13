@@ -1,32 +1,35 @@
-Participants: Robert, Martin, Holger, Kathi
+Participants: 
+
+- Robert
+- Martin
+- Holger
+- Kathi
 
 Brainstorming:
 
-El nino
-region: -170 - 120 grad, aequator: +/- 5; vertikal nur 5 werte: quasi eindimensionale daten
+El nino region: 
+- minus 170 to 120 degrees, Equator: +/- 5; 
+- vertically there are only 5 values - the data are practically one-dimensional
 
-- (automatisch datenset behalten, wenn im sonifikationspatch etwas geaendert wird...)
+Task:
 
-- adaption des gestrigen sonif-patches von HH auf die tas daten; es gibt schon einen tick (click) fuer monats und jahrangabe
+- we adopted the sonification patch of the previous session (including a monthly/ yearly tick to display the time passed)
 
-- andere region, die von el nino auch beeinflusst ist, glz. abspielen (unterstreucht viell. wahrnehmung des phaenomens)
+Braintorming:
 
-- testen versch. freq mappings; min und max werte per hand geraten (ausrechenn mit Reduce funktion geht leider nicht wenn die matrix zu groß ist)
+- it would be interesting to play a different region, which is influenced by El Nino as well, in the same time
 
-- lon zufaellig gewaehlt und gepannt, lat geht durch die 5 werte
-versuch: alles zufaellig zu machen, hohe density, 
+- testing of different frequency mappings
 
-- (java: tzahlenformat deutsch (komma statt punkt!))
+- we try out a high density of sound grains with a randomly chosen dataset: longitude is chosen randomly and panned; latitude goes over the 5 values; 
 
-- slowing down playing extremly to understand/ control sonification design
+- slowing down the playback extremly to listen in more detail and understand/ control sonification design
 
-- entweder granular synthese mit zufaelligen sehr dichten sounds oder mehrkanal sound glz. um lat 
+- either play sound grains with high density or a multi-channel output
 
-- desnity: 820 mal wird zufaellig ein wert gewaehlt, aber grain laenge laenger machen - "weichzeichner" um große konturen besser zu hoeren
+- density: 820 random values quickly played, but with more length for each grain (same effect as "soft focus lens" in photography), then larger contours might come out better
 
-- martin zeigt aus dem internet plots zu el nino und el nina ueber den ganzen globus und versch. variablen
-
-- freq getuned
+- tune the frequency
 
 - polyrhythmik kommt  raus, wenn 2 jahre pro sekunden
 
