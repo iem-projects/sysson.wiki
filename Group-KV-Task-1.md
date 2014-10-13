@@ -63,12 +63,15 @@ Description of Sonification approach:
 
 Audio files:
 
-Sonification Patches:
+-[Monsoon areas](https://soundcloud.com/syssonproject/task1-tas-pr-3225-3539) 
+-[Boulder, Colorado area](https://soundcloud.com/syssonproject/tas_pr_colorado)
 
 Discussion and Conclusion:
 
 - might be a coarse resolution, therefore the sound didnt meet our expectations...
 - strangly, in darwin again the temperature difference is so small
+
+Sonification Patches:
 
 ```scala
 // graph function source code
