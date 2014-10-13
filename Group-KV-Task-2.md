@@ -5,19 +5,17 @@ Participants:
 - Holger
 - Kathi
 
-Brainstorming:
-
-El nino region: 
-- minus 170 to 120 degrees, Equator: +/- 5; 
-- vertically there are only 5 values - the data are practically one-dimensional
-
 Task:
 
 - we adopted the sonification patch of the previous session (including a monthly/ yearly tick to display the time passed)
 
-Braintorming:
+- Find interesting patterns in El nino region: 
+- minus 170 to 120 degrees, Equator: +/- 5; 
+- vertically there are only 5 values - the data are practically one-dimensional
 
-- it would be interesting to play a different region, which is influenced by El Nino as well, in the same time
+- (it would be interesting to play a different region, which is influenced by El Nino as well, in the same time)
+
+Braintorming:
 
 - testing of different frequency mappings
 
@@ -29,29 +27,19 @@ Braintorming:
 
 - density: 820 random values quickly played, but with more length for each grain (same effect as "soft focus lens" in photography), then larger contours might come out better
 
-- tune the frequency
+- tune the frequency: it results a polyrythmic strcuture (with 2 years per second)
 
-- polyrhythmik kommt  raus, wenn 2 jahre pro sekunden
+- take rain data and play it in the same time
 
-- regen daten dazugenommen - als regensounds darueber
-
-- (wenn fenster zu groß wird (zb zuviele user values) verschwinden die controls unten)
-
-- regen mit linlin gemappt weil temperatur anders funktioniert als temperatur (weil regen absoluten nullpunkt hat);  wir wollen nichts hoeren wenns nicht regnet; im monatsmttel regnet es immer; frequenzen so weit aufgespreizt, dass die extremen regenevents deutlich rauskommen, sonst grummeln
+- rain has to be mapped differently (lin-lin), because there is an absolute zero; there is no sound if it is not raining; in monthly mean data, there still will rarely be silence; we spread the frequencies in such a large way, that we only hear the extreme rain events, normal rain is psychoacoustically masked (because it is "murmuring" at low pitch)
 
 - discussion: concentration on el nino with more rain (little rain - less than average -  is in the mapping more or less ignored)
 
-- (envelope als buffer ist schwierig zu implementieren)
+- max value is tuned by hand: temperature is normally distributed; rain has a rather exponential decay
 
-- temperatur folgt normalverteilung; regen eher einem exponentiellen abfall - wieder an max value per hand gedreht
+- tas and pr at the same time: with quick playback is difficult to hear the synchronicities, because the rain grains are longer than the temperature grains
 
-- tas und pr glz: bei schnellem abspielen ist es schwierig, die gleichzeitigkeit zu hoeren, weil die regen-grains länger sind als die temperatur-grains
-
-- change mapping polarity of pr sound: pr as very high values; versuch wieder eingestellt; man muesste das per hand gewahlte maximum (aus der pr verteilung) besser einstellen/ mit mehr info als daumen mal pi....
-
-
-
-Participants:
+- different approach: change mapping polarity of precipitation sound: low precipitation as very high pitches; not very useful
 
 Data file(s): 
 Eastward wind
@@ -67,15 +55,7 @@ Northward wind
 - ZON_200hPa_va_Amon_MPI-ESM-LR_rcp45_r1i1p1_200601-230012.nc 
 
 
-Task:
 
-Compare wind patterns in upper and lower atmosphere.
-
-- Make decision on how to read through data dimensions (time, latitudes)
-- Chose specific regions or use global data
-- Combine Eastward and Northward wind 
-- Represent the spatial characteristic of the data by your sonification 
- 
 Description of Sonification approach:
 
 Audio files:
