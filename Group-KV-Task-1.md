@@ -36,34 +36,28 @@ scanning temperature data and precipitation data and listen to both simultaneous
 - compare the zonal data sets to full data sets
  
 Brainstorming:
+
 - interesting could be convection areas, e.g., Monsoon areas, where temperature and precipitation are highly interacting; for the delay it is hard in monthly data
-- Himalayan region could be interesting on a monthly scale; e.g., compared to UK (where it ia alsways raining)
 
--(looking at the pr and tas plots to find an interesting region)
+- Himalayan region could be interesting on a monthly scale; e.g., compared to UK (where it is alsways raining)
 
--(strange plot - pr is given in kg per square meter per seconds; very small values, very dark; lines of long and lat not able to see)
+- Looking at the pr and tas plots to find an interesting region:
+-- strange plot - pr is given in kg per square meter per seconds; very small values, very dark; lines of long and lat not able to see
+-- it is difficult to find same spot in both data sets
 
--(difficult to find same spot in both data sets)
+- chosen region: 80 - 95 deg (103-109) E; 20 deg - 30 deg N (44-48)
 
-- region: 80 - 95 deg (103-109) E; 20 deg - 30 deg N (44-48)
+- 1st attempt - play Himalaya with panned longitude; latitude as frequency; density is rain
 
--(hit enter after changing the uservalues in the gui; then stop and restart again... not very userfriendly ;) pls type the values in!!!)
+- change region: perhaps larger in long and narrower in lat?
 
-- 1st attempt - play himalaya panned long; latitude as freq; density is rain
+- temperature seems to be super stable in  Northern India - cannot be?!!
 
-- perhaps larger in long and narower in lat?
+- new region, where there is more variation in temperature AND in precipitation: Boulder, Colorado, around 40 n (29), 105 w (52)
 
-- (two sonifications playing the same slice - need to move sliders twice by hand...)
+- other regions would be better, the grid resolution is too coarse for the task in order to calibrate the sonification
 
--(playing two sonifications along the same time is not possible)
-
--(copy and paste didnt work on shellys computer)
-
-- temperature seems to be super stable in  Northern India - cannt be?!!
-
-- new region, where there is more variation in temperature AND in precipitation: boulder, colorado, around 40 n (29), 105 w (52)
-
-- other regions would be better, where on a coarse grid... in order to calibrate the sonification: Darwin (12 s (10-15), 130 east)
+- try Darwin (12 s (10-15), 130 east)
 
 Description of Sonification approach:
 
@@ -73,7 +67,7 @@ Sonification Patches:
 
 Discussion and Conclusion:
 
-- might be a coarse resolution, therefore the sound didnt expect our expectations...
+- might be a coarse resolution, therefore the sound didnt meet our expectations...
 - strangly, in darwin again the temperature difference is so small
 
 ```scala
