@@ -22,11 +22,12 @@ Currently in DHCP mode. Needs fixed IP in the exhibition. If network doesn't com
 ## Software
 
 - SuperCollider is 3.6.3 -- do _not_ use 3.6.6 which has a bug with `DiskIn`, `VDiskIn`
-- needs sc3-plugins (at least `ArrayMin`, `ArrayMax`): [Link](https://gist.github.com/Sciss/02af79296b35f1e7536f) to procedure of how to build these on Debian against SC 3.6.3
+- needs sc3-plugins (at least `ArrayMin`, `ArrayMax`): https://gist.github.com/Sciss/02af79296b35f1e7536f[Link] to procedure of how to build these on Debian against SC 3.6.3
 
 ## Mellite
 
 Preferences:
+
 - Audio Device: `Turbulence` (functions as Jack client name and thus triggers patch bay in QJackCtl)
 - Input Channels: `2` (we need zero, perhaps safer to use non-zero)
 - Output Channels: `48`
