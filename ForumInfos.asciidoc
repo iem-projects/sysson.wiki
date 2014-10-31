@@ -17,4 +17,27 @@ Currently in DHCP mode. Needs fixed IP in the exhibition. If network doesn't com
 ## Directories
 
 - `~/Documents/devel` - root of source repositories
-- `~/sysson` - root of workspaces and data
+- `~/IEM/SysSon/installation` - root of workspaces, data, audio files etc.
+
+## Software
+
+- SuperCollider is 3.6.3 -- do _not_ use 3.6.6 which has a bug with `DiskIn`, `VDiskIn`
+- needs sc3-plugins (at least `ArrayMin`, `ArrayMax`): [Link](https://gist.github.com/Sciss/02af79296b35f1e7536f) to procedure of how to build these on Debian against SC 3.6.3
+
+## Mellite
+
+Preferences:
+- Audio Device: `Turbulence` (functions as Jack client name and thus triggers patch bay in QJackCtl)
+- Input Channels: `2` (we need zero, perhaps safer to use non-zero)
+- Output Channels: `48`
+- Sample Rate: `0` (use device default. RME Madiface should run at 44.1 kHz)
+- Block Size: `128` (this is to relax the CPU load)
+- Private Channels: `4096` (might be overkill)
+- Wire Buffers: `512`
+- Sensor Protocol: `UDP`
+- Sensor Port: `19820` (to be negotiated with Richard)
+- Sensor Command: `/turbulence`
+- Sensor Channels: `20`
+- Database Lock Timeout: `1000`
+
+Automatic start for Audio Server and Sensors enabled.
