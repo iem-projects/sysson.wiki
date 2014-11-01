@@ -19,6 +19,7 @@ Currently in DHCP mode. Needs fixed IP in the exhibition. If network doesn't com
 - __TODO__ user prefs has automatic login checked, but that doesn't seem to work, yet
 - Auto-start files are in `~/.config/autostart`. It is not possible to symlink from `/usr`, so instead the `.desktop` files must be copied
 - Copy `/usr/share/applications/qjackctl.desktop` and `hdspmixer.desktop` into `~/.config/autostart`
+- GNOME settings > Privacy. Disable screen lock
 
 ## QJackCtl setup
 
