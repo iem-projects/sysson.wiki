@@ -14,6 +14,29 @@ Currently in DHCP mode. Needs fixed IP in the exhibition. If network doesn't com
 - `hdspmixer`
 - `alsamixer` -> __F6__ to change to MADI card. In all channels view, on the very right hand side, find `Master`, should be in `System Clock Mode [Master]`.
 
+## System
+
+- __TODO__ user prefs has automatic login checked, but that doesn't seem to work, yet
+- Auto-start files are in `~/.config/autostart`. It is not possible to symlink from `/usr`, so instead the `.desktop` files must be copied
+- Copy `/usr/share/applications/qjackctl.desktop` and `hdspmixer.desktop` into `~/.config/autostart`
+
+## QJackCtl setup
+
+Preset name is `madiface`
+
+- `Driver`: `alsa`
+- `Input Device` and `Output Device`: `hw:Default,0` (RME MADIface)
+- channels, latency: default
+- `MIDI Driver`: `none`
+- `Realtime` enabled, default priority
+- `Frames/Period`: `1024`
+- `Sample Rate`: `44100`
+- `Periods/Buffer`: `2`
+
+In `Options`, check `Activate Patchbay persistence`: `/home/iem/Documents/jack/default.xml` which wires up `Turbulence` and `system`.
+
+In `Misc`, check `Start JACK audio server on application startup`
+
 ## Directories
 
 - `~/Documents/devel` - root of source repositories
