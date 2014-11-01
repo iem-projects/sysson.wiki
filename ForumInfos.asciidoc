@@ -20,6 +20,7 @@ Currently in DHCP mode. Needs fixed IP in the exhibition. If network doesn't com
 - Auto-start files are in `~/.config/autostart`. It is not possible to symlink from `/usr`, so instead the `.desktop` files must be copied
 - Copy `/usr/share/applications/qjackctl.desktop` and `hdspmixer.desktop` into `~/.config/autostart`
 - GNOME settings > Privacy. Disable screen lock
+- Allow user `iem` to run `/sbin/shutdown` without prompting for password: http://ubuntuforums.org/showthread.php?t=897567[See this document]. Run `sudo visudo` and add the following line: `iem ALL=(ALL) NOPASSWD:/sbin/reboot,/sbin/shutdown`.
 
 ## QJackCtl setup
 
