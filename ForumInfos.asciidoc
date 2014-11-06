@@ -7,7 +7,7 @@
 
 ## Network
 
-Currently in DHCP mode. Needs fixed IP in the exhibition. If network doesn't come up, change to `su` and run `ifup eth1`.
+The machine needs a fixed IP in the exhibition. https://wiki.debian.org/NetworkConfiguration#Configuring_the_interface_manually[This document] describes the process of editing `/etc/network/interfaces` accordingly.
 
 ## MADI interface
 
