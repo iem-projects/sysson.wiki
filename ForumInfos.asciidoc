@@ -20,7 +20,7 @@ Currently in DHCP mode. Needs fixed IP in the exhibition. If network doesn't com
 - Auto-start files are in `~/.config/autostart`. It is not possible to symlink from `/usr`, so instead the `.desktop` files must be copied
 - Copy `/usr/share/applications/qjackctl.desktop` and `hdspmixer.desktop` into `~/.config/autostart`
 - GNOME settings > Privacy. Disable screen lock
-- Allow user `iem` to run `/sbin/shutdown` without prompting for password: http://ubuntuforums.org/showthread.php?t=897567[See this document]. Run `sudo visudo` and add the following line: `iem ALL=(ALL) NOPASSWD:/sbin/reboot,/sbin/shutdown`.
+- Allow user `iem` to run `/sbin/shutdown now` without prompting for password: http://ubuntuforums.org/showthread.php?t=897567[See this document]. Run `sudo visudo` and add the following line: `iem ALL=(ALL) NOPASSWD:/sbin/reboot,/sbin/shutdown`.
 
 ## QJackCtl setup
 
@@ -37,7 +37,7 @@ Preset name is `madiface`
 
 In `Options`, check `Activate Patchbay persistence`: `/home/iem/Documents/jack/default.xml` which wires up `Turbulence` and `system`.
 
-In `Misc`, check `Start JACK audio server on application startup`
+In `Misc`, check `Start JACK audio server on application startup`. Deactivate confirmations for quitting server and application.
 
 ## Directories
 
@@ -60,6 +60,7 @@ Preferences:
 - Block Size: `128` (this is to relax the CPU load)
 - Private Channels: `4096` (might be overkill)
 - Wire Buffers: `512`
+- Real-Time Memory: `128`
 - Sensor Protocol: `UDP`
 - Sensor Port: `19820` (to be negotiated with Richard)
 - Sensor Command: `/turbulence`
