@@ -5,7 +5,7 @@ ___
 
 The Start Window is the first one to appear when starting the SysSon program and is labeled as "SysSon" including the currently used version number. 
 
-![](manual/Icons/Start_running.png)
+![](Icons/Start_running.png)
 
 There is only one function that can be used directly at this window. It is the `Stop` button that allows you to stop any running (sound) process. 
 
@@ -48,7 +48,7 @@ Exit the program.
 
 Opens a window for setting preferences.
 
-![](manual/Icons/Start_Edit_Options.png)
+![](Icons/Start_Edit_Options.png)
 
 **Look-and-Feel: **
 
