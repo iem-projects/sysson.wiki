@@ -4,7 +4,7 @@
 * Installing the SysSon Software
 * [Introducing the GUI](Introduction.markdown)
 * **Basic Features**
-	* [[The Start Window|Start Window.markdown]]
+	* [[The Start Window|Start Window]]
 	* [The Workspace](Workspace Window.markdown)
 	* [The Data Source Window](Data Source Window.markdown)
 	* [The Plot Window](Plot Window.markdown)
