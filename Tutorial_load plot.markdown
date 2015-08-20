@@ -1,32 +1,34 @@
-#Data Plot
+#3D Data Plot
 
 In this section you will learn how to create a plot out of a three-dimensional data matrix.
 
+---
+
 ##Rough Guide
 
-- add a ![](Icons/Icon_Plot.png =20x) plot element to your workspace by clicking the ![Plus](Icons/Icon_Plus.png =20x) button
-- open the plot window by clicking the ![](Icons/Icon_Eye.png =20x) eye
-- load a data matrix to the ![](Icons/Icon_target.png =20x) target symbol
-- choose `index` for time dimensions
-- choose `slice` for any other dimension you want to display
-- assign the dimensions to the ![](Icons/Icon_Paper-Clip.png =20x) paper-clip symbol indicated near the ![](Icons/Icon_Hand.png =17x) hand symbol
-- adjust the plot to your needs (zoom-in, change colourscheme)
+- Add a plot element ![](Icons/Icon_Plot.png =20x) to your workspace by clicking the plus button ![Plus](Icons/Icon_Plus.png =20x)
+- Open the plot window by clicking the eye button ![](Icons/Icon_Eye.png =20x)
+- Load a data matrix to the target symbol ![](Icons/Icon_target.png =20x)
+- Choose `index` for time dimensions
+- Choose `slice` for any other dimension you want to display (usually *longitude* and *latitude*)
+- Assign the dimensions to the paper-clip symbol ![](Icons/Icon_Paper-Clip.png =20x) indicated near the hand symbol ![](Icons/Icon_Hand.png =17x)
+- Adjust the plot to your needs (zoom-in, change colourscheme...)
 ___
 
 
-Visit [The Plot Window](Plot Window.markdown) to get an overview of its functionality.
+Visit [[The Plot Window|Plot Window]] to get an overview of its functionality.
 
-Have a look for a **one-dimensional vector** plot example [here](Tutorial_explore data.markdown).
+Have a look for a **one-dimensional vector** plot example [[here|Tutorial_explore data]].
 
 ##Detailed Description
 
-Starting point for creating a **plot** is the workspace that is already filled with the **data you want to visualise**. Learn how to create a workspace [here](Tutorial_load data.markdown).
+Starting point for creating a **plot** is the workspace that is already filled with the **data you want to visualise**. Learn how to create a workspace [[here|Tutorial_load data]].
 
-Click the ![Plus](Icons/Icon_Plus.png =20x) button to **add a plot-object** to your project.
+Click the plus button ![Plus](Icons/Icon_Plus.png =20x) to **add a plot-object** to your project.
 
 ![](Icons/Plot_add.png)
 
- Choose ![](Icons/Icon_Plot.png =20x) the plot symbol out of the list that will show up when clicking the plus button.
+ Choose the plot symbol ![](Icons/Icon_Plot.png =20x) out of the list that will show up when clicking the plus button.
 
 ![](Icons/Plot_object.png)
 
@@ -34,15 +36,15 @@ In the next step you are prompted to **name** your plot. You can also change the
 
 ![](Icons/Plot_name.png)
 
-To start editing the plot, select the plot object in the workspace and click on the ![](Icons/Icon_Eye.png =20x) eye button.
+To start editing the plot, select the plot object in the workspace and click on the eye button ![](Icons/Icon_Eye.png =20x).
 
 ![](Icons/Plot_view.png)
 
-The **plot window** opens, which is an empty mask so far. Visit [The Plot Window](Plot Window.markdown) to get an overview of its functionality.
+The **plot window** opens, which is an empty mask so far. Visit [[The Plot Window|Plot Window]] to get an overview of its functionality.
 
 ![](Icons/Plot_empty.png)
 
-To **load data to your plot**, open [the data source window](Data Source Window.markdown) by selecting the desired data set in the workspace and clicking the ![](Icons/Icon_Eye.png =20x) eye button. Select the **data matrix** of your choice, click once, hold the mousekey and drag it to the ![](Icons/Icon_Target.png =20x) target symbol in the plot window. 
+To **load data to your plot**, open [[the data source window|Data Source Window]] by selecting the desired data set in the workspace and clicking the eye button ![](Icons/Icon_Eye.png =20x). Select the **data matrix** of your choice, click once, hold the mousekey and drag it to the target symbol  ![](Icons/Icon_Target.png =20x) in the plot window. 
 
 ![](Icons/Plot_drag data.png)
 
@@ -54,7 +56,7 @@ In the next step the plot mask is extended. In the lower left corner the **data 
 
 ![](Icons/Plot_dimensions.png)
 
-Click the ![Plus](Icons/Icon_plus.png =20x) button in the `Dimensions`-field. You have three possibilities now to choose, `Index`, `Slice` and `Stride`. 
+Click the plus button ![Plus](Icons/Icon_plus.png =20x) in the `Dimensions`-field. You have three possibilities now to choose, `Index`, `Slice` and `Stride`. 
 
 For the **time**-dimension it is recommended to choose `Index` because the plot will be represented over time. 
 
@@ -62,13 +64,13 @@ For the **time**-dimension it is recommended to choose `Index` because the plot 
 
 Choose `Slice` for lat (latitude) and lon (longitude). 
 
-You will get a slider for each dimension according to your choice. Find more information about the functionality of the sliders [here](Icons.markdown).
+You will get a slider for each dimension according to your choice. Find more information about the functionality of the sliders [[here|Icons]].
 
 Assign the `Y-Axis` and `X-Axis` to the according dimension. In this case the Y-Axis is assigend to lat (latitude) and the X-Axis to lon (longitude).
 
 ![](Icons/Plot_Slider X.png)
 
-Click the `Y-Axis` button, keep the mousebutton pressed, drag the mousepointer over the ![](Icons/Icon_Paper-Clip.png =20x) paper-clip symbol of the *lat* (latitude) and drop the Y-Axis here.
+Click the `Y-Axis` button, keep the mousebutton pressed, drag the mousepointer over the paper-clip symbol  ![](Icons/Icon_Paper-Clip.png =20x) of the *lat* (latitude) and drop the Y-Axis here.
 
 ![](Icons/Plot_X-axis.png =150x)
 
@@ -88,13 +90,13 @@ Choose **map-overlay** to get the contours of the continents.
 
 ![](Icons/Plot_Map overlay.png)
 
-Pull a rectangle from left to right or adjust the sliders accordingly to **zoom-into** a region of interest.
+Pull a rectangle from left to right or adjust the sliders accordingly to **zoom into** a region of interest.
 
 ![](Icons/Plot_zoom.png)
 
 ![](Icons/Plot_zoom-in.png)
 
-The `Palette` contains a drop-down list with different colourschemes. This allows you to manipulate the plot according to your needs. 
+The `Palette` contains a drop-down list with different colourschemes. This allows you to manipulate the plot according to your needs. The default setting is *Panoply*.
 
 ![](Icons/Plot_scheme.png)
 

@@ -3,8 +3,8 @@
 This section describes how to load audio files to your workspace.
 ___
 
-* select ![](Icons/Icon_AudioGrapheme.png =20x) the AudioGrapheme symbol out of the list when clicking ![Plus](Icons/Icon_Plus.png =20x) the plus button
-* select the audio file on your volume
-* select the parent folder of the audio file
-* choose a file store name
-* file and file location are added to the workspace
+* Select the AudioGrapheme element ![](Icons/Icon_AudioGrapheme.png =20x) out of the list when clicking the plus button ![Plus](Icons/Icon_Plus.png =20x) 
+* Select the audio file on your volume
+* Select the parent folder of the audio file
+* Choose a file store name
+* File and file location are added to the workspace

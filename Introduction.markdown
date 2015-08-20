@@ -1,11 +1,11 @@
 # Introducing the GUI
 
-The framework provides a rich application programming interface (API) which interlinks data I/O, visual and auditory display. A standalone application provides both a **graphical user interface** and a **text based shell** for the Scala language. As input format, the [Network Common Data Form (NetCDF)](Glossary.markdown) is used. The framework functions both as analysis tool for the climate scientists via a graphical user interface and development environment for the soniﬁcation design using a text editor.
+The framework provides a rich application programming interface (API) which interlinks data I/O, visual and auditory display. A standalone application provides both a **graphical user interface** and a **text based shell** for the Scala language. As input format, the [[Network Common Data Form (NetCDF)|Glossary]] is used. The framework functions both as analysis tool for the climate scientists via a graphical user interface and development environment for the soniﬁcation design using a text editor.
 
 ##Overview of the GUI
 
 
-- The Main Window
+- The Start Window
 - The Log Window
 - The Workspace
 - The Data Source Window
@@ -21,7 +21,7 @@ The framework provides a rich application programming interface (API) which inte
 
 The audio system runs a realtime sound synthesis server based on the underlying computer music framework [**SoundProcesses**](https://github.com/Sciss/SoundProcesses).
 
-Visit [The Start Window](Start Window.markdown) for a detailed description of its functionality.
+Visit [[The Start Window|Start Window]] for a detailed description of its functionality.
 
 ####The Log Window
 
@@ -33,18 +33,18 @@ The Log Window displays the response of the interpreter such as results of code 
 
 ![](Icons/Introduction_Workspace_filled.png)
 
-A **workspace** contains all the data soures and
+The **workspace** contains all the data soures and
 the parametrised soniﬁcation instances.
 
-Learn more about workspaces [here](Tutorial_load data.markdown).
+Learn more about workspaces [[here|Workspace Window]].
 
 ####The Data Source Window
 
 ![](Icons/Introduction_Data-Window.png)
 
-A **data source** is a collection of variables stored in an [**HDF5**](Glossary.markdown) or [**NetCDF**](Glossary.markdown) ﬁle.
+A **data source** is a collection of variables stored in an [[**HDF5**|Glossary]] or [[**NetCDF**|Glossary]] ﬁle.
 
-Learn more about Data Sources [here](Data Sources.markdonw).
+Learn more about Data Sources [here](Data Source Window.markdown).
 
 ####The Plot Window
 
@@ -52,7 +52,7 @@ Learn more about Data Sources [here](Data Sources.markdonw).
 
 Standard **plot** objects can be created. They are stored with the workspace and can be synchronised with the soniﬁcation editors.
 
-Learn more about Plots [here](Tutorial_load plot.markdown).
+Learn more about Plots [[here|Plot Window]].
 
 ####The Sonification Window
 
@@ -60,7 +60,7 @@ Learn more about Plots [here](Tutorial_load plot.markdown).
 
 A **soniﬁcation** object comprises of a sound function and a data and control interface compiled from a patch, as well as a dictionary that maps between logical data variables and dimensions and selections from the data sources.
 
-Learn more about Sonifications [here](Tutorial_load sonification.markdown).
+Learn more about Sonifications [[here|Sonification Window]].
 
 ####The Synth Graph Code Editor
 
@@ -69,4 +69,4 @@ Learn more about Sonifications [here](Tutorial_load sonification.markdown).
 
 A **patch** is a textual description of a soniﬁcation model, using DSP unit generators and domain speciﬁc data selection and transformation blocks.
 
-Learn more about coding [here](Tutorial_load code.markdown).
+Learn more about coding [[here|Tutorial_load code]].

@@ -1,6 +1,6 @@
 #The Data Source Window
 
-This section describes in detail the functionality of the Data Source Window. To get hands-on have a look at the ["Getting Started"](Table of Contents.markdown) section.
+This section describes in detail the functionality of the Data Source Window. To get hands-on have a look at the [["Getting Started"|Table of Contents]] section.
 ___
 
 The Data Source Window is labeled with the data source's filename.
@@ -10,7 +10,7 @@ The Data Source Window is labeled with the data source's filename.
 #The Menu Bar
 This subsection describes the items in the Data Source Window’s drop-down menu bar.
 
-The most items are the same as in [The Start Window](Start Window.markdown). Additional ones are described as follows:
+The most items are the same as in [[The Start Window|Start Window]]. Additional ones are described as follows:
 
 ##File
 
@@ -26,17 +26,17 @@ Exports the displayed window into a PDF (Portable Document Format).
 
 ###Plot 1D
 
-Creates a plot of a one-dimensional data vector.
+Creates a [[plot|Tutorial_explore data]] of a one-dimensional data vector.
 
 ###Plot Distribution
 
-Creates a histogram and an accumulative histogram for a one-dimensional data vector.
+Creates a [[histogram|Tutorial_explore data]] and an accumulative histogram for a one-dimensional data vector.
 
 ###Calculate Anomalies
 
-Calculates anomalies for a one-dimensional data vector stored in a monthly resoltuion with the first index corresponding to January. 
+Calculates [[anomalies|Tutorial_explore data]] for a one-dimensional data vector stored in a monthly resolution with the first index corresponding to January. 
 
 ###Concatenate Matrix
 
-Concatenates two matrices of equal dimension. 
+[[Concatenates|Tutorial_explore data]] two matrices of equal dimension. 
 

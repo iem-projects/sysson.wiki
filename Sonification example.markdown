@@ -1,4 +1,4 @@
-##An Example of the Sonification GUI##
+##An Example for 3D Data Sonification##
 
 There are three default-areas in an empty sonification window. 
 
@@ -6,21 +6,21 @@ There are three default-areas in an empty sonification window.
 
 - The **"Controls"** give you the possibility to adjust dedicated parameters. 
 
-- The **"Transport"** buttons should be familiar by standard audio-applications, which allow you to ![](Icons/Icon_Stop.png =20x) *stop*, ![](Icons/Icon_Pause.png =20x) *pause*, ![](Icons/Icon_Play.png =20x) *play* and ![](Icons/Icon_Mute.png =20x) *mute* the sonification. 
+- The **"Transport"** buttons should be familiar by standard audio-applications, which allow you to *stop* ![](Icons/Icon_Stop.png =20x), *pause*  ![](Icons/Icon_Pause.png =20x), *play* ![](Icons/Icon_Play.png =20x)  and *mute* ![](Icons/Icon_Mute.png =20x) the sonification. 
 
 ![](Icons/Sonification_window-naming.png)
 
-Dependend on your code in the [**Synth Graph Code Window**](Tutorial_load code.markdown) the areas in your sonification window will be extended by **data assigning** possibilities and several **controls**. 
+Dependend on your code in the [[**Synth Graph Code Window**|Tutorial_load code]] the areas in your sonification window will be extended by **data assigning** possibilities and several **controls**. 
 
 ![](Icons/Sonification-data-fill-solo.png)
 
 ###The Mapping Area###
 
-The *Mapping Area* allows you to **load data** to the sonification-object. The `target` symbol takes the matrix of your  [HDF5](Glossary.markdown) or [NetCDF](Glossary.markdown) file.
+The *Mapping Area* allows you to **load data** to the sonification element. The `target` symbol takes the matrix of your  [[HDF5|Glossary]] or [[NetCDF|Glossary]] file.
 
-Select the data-source element in your workspace and open it by clicking the ![](Icons/Icon_Eye.png =20x) eye button. 
+Select the data-source element in your workspace and open it by clicking the eye button ![](Icons/Icon_Eye.png =20x). 
 
-Choose the data-matrix by selecting the according row. Press the left mouse-button, hold it. Drag the data above ![](Icons/Icon_Target.png =20x) the **target** symbol, the mouse-pointer will change its look. Drop the data matrix there. 
+Choose the data-matrix by selecting the according line. Press the left mouse-button, hold it. Drag the data above the **target** symbol ![](Icons/Icon_Target.png =20x), the mouse-pointer will change its look. Drop the data matrix there. 
 
 ![](Icons/Sonification_load data.png)
 
@@ -32,11 +32,11 @@ Right after assigning, the name of the data-matrix is displayed in the descripti
 
 ![](Icons/Sonification_mapping-data-loaded.png)
 
-Click the ![](Icons/Icon_Plus.png =20x) "Plus" ("Add New Reduction") beside each dimension label.
+Click the plus button ![](Icons/Icon_Plus.png =20x) ("Add New Reduction") beside each dimension label.
 
 ![](Icons/Sonification_mapping-dimension-add.png)
 
-A list will open where you can select one out of three possible assignments. You will get a **slider** for each dimension according to your choice. Find more information about the functionality of the sliders [here](Icons.markdown). 
+A list will open where you can select one out of three possible assignments. You will get a **slider** for each dimension according to your choice. Find more information about the functionality of the sliders [[here|Icons]]. 
 
 ![](Icons/Sonification_mapping-dimensions.png)
 
@@ -46,7 +46,7 @@ To **change the indexes** of the regions, you can either use the **sliders**, **
 
 ![](Icons/Sonification_mapping-dimensions-fill.png)
 
-Besides the ![](Icons/Icon_Hand.png =20x) hand symbol you will see buttons like `time` and `lon`. This one you have to adjust to the ![](Icons/Icon_Paper-Clip.png =20x) paper-clip symbol next to the according label (`time` belongs to "**time**", `lon` belongs to "**lon**")
+Besides the hand symbol  ![](Icons/Icon_Hand.png =20x) you will see buttons like `time` and `lon`. This one you have to adjust to the paper-clip symbol  ![](Icons/Icon_Paper-Clip.png =20x) next to the according label (`time` belongs to "**time**", `lon` belongs to "**lon**".)
 
 Press the button and hold it. Drag and drop it above the paper-clip symbol. 
 
@@ -60,6 +60,8 @@ Repeat dragging and dropping for all indicated buttons. The name of each dimensi
 
 Choose regions of interest by adjusting the sliders accordingly. 
 
+Check out the section [[Synchronising Methods|Tutorial_synchronise]] to facilitate slider operations.
+
 ###Controls
 
 Every *UserValue* in your code will create a **control** element. You can adjust the values by typing explicit numbers or using the up-down arrows of the number box. The control elements are labeled according your definition in the code. 
@@ -68,12 +70,12 @@ Every *UserValue* in your code will create a **control** element. You can adjust
 
 ###Transport
 
-The **"Transport"** buttons should be familiar by standard audio-applications, which allow you to ![](Icons/Icon_Stop.png =20x) *stop*, ![](Icons/Icon_Pause.png =20x) *pause*, ![](Icons/Icon_Play.png =20x) *play* and ![](Icons/Icon_Mute.png =20x) *mute* the sonification. 
+The **"Transport"** buttons should be familiar by standard audio-applications, which allow you to *stop* ![](Icons/Icon_Stop.png =20x), *pause*  ![](Icons/Icon_Pause.png =20x), *play* ![](Icons/Icon_Play.png =20x)  and *mute* ![](Icons/Icon_Mute.png =20x) the sonification.
 
 ![](Icons/Sonification_transport.png)
 
 ###The Log Window
-Keep an eye on [the Log Window](Introduction.markdown). It displays actual calculated values and informs you about problems.
+Keep an eye on [[the Log Window|Introduction]]. It displays actual calculated values and informs you about problems.
 
 ![](Icons/Sonification_Log.png)
 

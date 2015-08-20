@@ -15,7 +15,9 @@ There is a coloured **level meter** below the SysSon logo that shows you the rel
 
 The smaller **load meter** next to the stop button gives you an impression of the CPU load.
 
-The little icons in the lower right area of the window are related to the underlying computer music application [Melitte](Glossary.markdown) and are not further explained because of no relevance for the usage of SysSon.
+The little icons in the lower right area of the window are related to the underlying computer music application [[Mellite|Glossary]] and are not further explained because of no relevance for the usage of SysSon.
+
+---
 
 #The Menu Bar
 This subsection describes the items in the Start Window’s drop-down menu bar.
@@ -23,12 +25,12 @@ This subsection describes the items in the Start Window’s drop-down menu bar.
 ##File
 
 ###New
-**Workspace:** Opens a dialogue window for creating a new [workspace](Introduction.markdown).
+**Workspace:** Opens a dialogue window for creating a new [[workspace|Introduction]].
 
-**Interpreter:** Opens a dialogue window for creating a new [interpreter](Glossary.markdown).
+**Interpreter:** Opens a dialogue window for creating a new [[interpreter|Glossary]].
 
 ###Convert
-**Spreadsheet To netCDF:** Opens a window for searching for a spreadsheet on your volume and converts it into the [netCDF](Glossary.markdown) format.
+**Spreadsheet To netCDF:** Opens a window for searching for a spreadsheet on your volume and converts it into the [[netCDF|Glossary]] format. Check out the section [[Advanced Features|Table of Contents]] for further information.
 
 ###Open
 
@@ -36,7 +38,7 @@ Opens a dialogue window for opening an existing *workspace* by browsing for the 
 
 ###Open Recent
 
-Opens a menu with the latest used projects titles to allow fast selection of recent opened projects.
+Opens a menu with the latest used project titles to allow fast selection of recent opened projects.
 
 ###Exit
 
@@ -50,39 +52,6 @@ Opens a window for setting preferences.
 
 ![](Icons/Start_Edit_Options.png)
 
-**Look-and-Feel: **
-
-**Native Window Decoration: **
-
-**SuperCollider(scsynth): **
-
-**Input Channels: **
-
-**Output Channels: **
-
-**Sample Rate: **
-
-**Block Size: **
-
-**Private Channels: **
-
-**Wire Buffers: **
-
-**Real-Time Memory [KB]: **
-
-**Headphones Bus: **
-
-**Sensor Port: **
-
-**Automatic Start: **
-
-**Sensor Command: **
-
-**Sensor Channels: **
-
-**Database Lock Timeout [ms]: **
-
-**OK: ** Saves the changes.
 
 ##Actions
 
@@ -90,7 +59,7 @@ Opens a window for setting preferences.
 
 ##View
 
-**Show Log Window: ** Displays the [Log Window](Introduction.markdown) and brings it into the foreground.
+**Show Log Window: ** Displays the [[Log Window|Introduction]] and brings it into the foreground.
 
 **Clear Log Window: ** Clears the entries in the Log Window.
 
@@ -100,12 +69,10 @@ Opens a window for setting preferences.
 
 ##Debug
 
-**Dump OSC: **
+**Dump OSC: ** Not relevant for the use of SysSon.
 
-**Debug Logging: **
+**Debug Logging: ** Not relevant for the use of SysSon.
 
 ##Help
 
 **About SysSon: ** Displays information about the current version of SysSon.
-
-**Documentation: **

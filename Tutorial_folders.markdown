@@ -2,16 +2,18 @@
 
 This sections shows you how to use the folders in the Workspace to keep it organised.
 
+---
+
 ##Rough Guide
 
-- add a ![](Icons/Icon_Folder.png =20x) folder by clicking the ![](Icons/Icon_Plus.png =20x) plus button
-- drag the desired data into the folder
+- Add a folder ![](Icons/Icon_Folder.png =20x) by clicking the plus button ![](Icons/Icon_Plus.png =20x)
+- Drag the desired data into the folder
 
 ##Detailed Description
 
-Starting point is the workspace that is already filled with the data you want to process. Learn how to create a workspace [here](Tutorial_load data.markdown).
+Starting point is the [[workspace|Introduction]] that is already filled with the data you want to process. Learn how to create a workspace [[here|Tutorial_load data]].
 
-Click the ![Plus](Icons/Icon_Plus.png =20x) plus button to **add a folder** to your project. Choose ![](Icons/Icon_Folder.png =20x) the folder symbol out of the list that will show up when clicking the plus button. Name the folder to your needs.
+Click the plus button ![Plus](Icons/Icon_Plus.png =20x) to **add a folder** to your project. Choose the folder symbol  ![](Icons/Icon_Folder.png =20x) out of the list that will show up when clicking the plus button. Name the folder to your needs.
 
 ![](Icons/Folder_add.png)
 

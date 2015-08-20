@@ -1,9 +1,9 @@
 #The Sonification Window
 
-This section describes in detail the functionality of the Sonification Window. To get hands-on have a look at the ["Getting Started"](Table of Contents.markdown) section.
+This section describes in detail the functionality of the Sonification Window. To get hands-on have a look at the [["Getting Started"|Table of Contents]] section.
 ___
 
-The Sonification Window is labeled with the name you gave it in your workspace.
+The Sonification Window is labeled with the name you gave it in your [[workspace|Introduction]].
 
 
 
@@ -21,5 +21,5 @@ Close the window.
 
 ###Export as Audio File
 
-Exports an [audio file](Audioexport.markdown) of the currently opened sonification element. 
+Exports an [[audio file|Audioexport]] of the currently opened sonification element. 
 

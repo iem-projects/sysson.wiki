@@ -12,9 +12,9 @@ The SysSon interpreter is an editor that directly executes instructions written 
 
 [NetCDF](http://www.unidata.ucar.edu/software/netcdf/) is a set of software libraries and self-describing, machine-independent data formats that support the creation, access, and sharing of array-oriented scientific data.
 
-###Melitte
+###Mellite
 
-[Melitte](https://github.com/Sciss/Mellite) is a computer music application, implemented as a graphical front end for SoundProcesses. It is Copyright 2012–2015 by Hanns Holger Rutz. All rights reserved. Mellite is released under the GNU General Public License v3+.
+[Mellite](https://github.com/Sciss/Mellite) is a computer music application, implemented as a graphical front end for SoundProcesses. It is Copyright 2012–2015 by Hanns Holger Rutz. All rights reserved. Mellite is released under the GNU General Public License v3+.
 
 ###Scala
 
@@ -22,7 +22,7 @@ The SysSon interpreter is an editor that directly executes instructions written 
 
 ###ScalaCollider
 
-[ScalaCollider](https://github.com/Sciss/ScalaCollider) is a SuperCollider client for the Scala programming language. It is Copyright 2008–2015 by [Hanns Holger Rutz](http://www.sciss.de/). All rights reserved. ScalaCollider is released under the GNU General Public License.
+[ScalaCollider](https://github.com/Sciss/ScalaCollider) is a SuperCollider client for the Scala programming language. It is Copyright 2008–2015 by [Hanns Holger Rutz](http://www.sciss.de/). All rights reserved. ScalaCollider is released under the GNU General Public License. Check out ScalaCollider's wiki  at [github.com/Sciss/ScalaCollider/wiki](https://github.com/Sciss/ScalaCollider/wiki) for further information. The API documentation is available at [sciss.github.io/ScalaCollider/latest/api](http://sciss.github.io/ScalaCollider/latest/api/#package).
 
 
 ###Sonification
