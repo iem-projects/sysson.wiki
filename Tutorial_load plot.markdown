@@ -4,7 +4,7 @@ In this section you will learn how to create a plot out of a three-dimensional d
 
 ---
 
-##Rough Guide
+##Rough Description
 
 - Add a plot element ![](Icons/Icon_Plot.png =20x) to your workspace by clicking the plus button ![Plus](Icons/Icon_Plus.png =20x)
 - Open the plot window by clicking the eye button ![](Icons/Icon_Eye.png =20x)

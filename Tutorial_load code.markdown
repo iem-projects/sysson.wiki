@@ -16,7 +16,7 @@ This section describes how to use the Synth Graph Code editor to create sonifica
 
 Starting point for editing **code** is the sonification window you already created in the workspace. Learn how to create a sonification [[here|Tutorial_load sonification]].
 
-The sonification window is an empty mask so far. You are able to fill the mask to your needs by entering code in the [[**Synth Graph Code editor**|Introduction]] using the programming language [[ScalaCollider|Glossary]]. Have a look at the [[sonification example|Sonification example]] to get an idea of a working sonification.
+The sonification window is an empty mask so far. You are able to fill the mask to your needs by entering code in the [[Synth Graph Code Editor|Introduction]] using the programming language [[ScalaCollider|Glossary]]. Have a look at the [[sonification example|Sonification example]] to get an idea of a working sonification.
 
 Click the "Edit Synth Graph" button  ![Notepad](Icons/Icon_Edit_Code.png =20x)  to get started with **coding**. 
 
@@ -38,7 +38,7 @@ The **hammer** symbol of the ![Compile button](Icons/Code_Compile_green.png =60x
 
 The **hammer** symbol of the ![Compile button](Icons/Code_Compile_red.png =60x) "Compile" button changes its colour to **red** when compiling was **not successful**. 
 
-In this case an **error message** appears in the [[**Log window**|Intorduction]] that is automatically opened when starting SysSon. It will give you some hints about the possible problem. In the example below the command `linlin` was not correctly typed and is indicated by an arrow.
+In this case an **error message** appears in the [[Log window|Introduction]] that is automatically opened when starting SysSon. It will give you some hints about the possible problem. In the example below the command `linlin` was not correctly typed and is indicated by an arrow.
 
 ![](Icons/Code_Log-error.png)
 

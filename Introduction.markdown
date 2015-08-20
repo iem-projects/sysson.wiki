@@ -19,7 +19,7 @@ The framework provides a rich application programming interface (API) which inte
 
 ![SysSon_Startfenster](Icons\Start_running.png)
 
-The audio system runs a realtime sound synthesis server based on the underlying computer music framework [**SoundProcesses**](https://github.com/Sciss/SoundProcesses).
+The audio system runs a realtime sound synthesis server based on the underlying computer music framework [[**SoundProcesses**|Glossary]].
 
 Visit [[The Start Window|Start Window]] for a detailed description of its functionality.
 
@@ -44,7 +44,7 @@ Learn more about workspaces [[here|Workspace Window]].
 
 A **data source** is a collection of variables stored in an [[**HDF5**|Glossary]] or [[**NetCDF**|Glossary]] ﬁle.
 
-Learn more about Data Sources [here](Data Source Window.markdown).
+Learn more about Data Sources [[here|Data Source Window.markdown]].
 
 ####The Plot Window
 

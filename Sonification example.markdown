@@ -6,17 +6,19 @@ There are three default-areas in an empty sonification window.
 
 - The **"Controls"** give you the possibility to adjust dedicated parameters. 
 
-- The **"Transport"** buttons should be familiar by standard audio-applications, which allow you to *stop* ![](Icons/Icon_Stop.png =20x), *pause*  ![](Icons/Icon_Pause.png =20x), *play* ![](Icons/Icon_Play.png =20x)  and *mute* ![](Icons/Icon_Mute.png =20x) the sonification. 
+- The **"Transport"** buttons should be familiar by standard audio-applications, which allow you to `Stop`, `Pause`, `Play` and `Mute` the sonification. 
 
 ![](Icons/Sonification_window-naming.png)
 
-Dependend on your code in the [[**Synth Graph Code Window**|Tutorial_load code]] the areas in your sonification window will be extended by **data assigning** possibilities and several **controls**. 
+Dependend on your code in the [[Synth Graph Code Window|Tutorial_load code]] the areas in your sonification window will be extended by **data assigning** possibilities and several **controls**. 
 
 ![](Icons/Sonification-data-fill-solo.png)
 
 ###The Mapping Area###
 
-The *Mapping Area* allows you to **load data** to the sonification element. The `target` symbol takes the matrix of your  [[HDF5|Glossary]] or [[NetCDF|Glossary]] file.
+The *Mapping Area* allows you to **load data** to the sonification element. The `Target` symbol takes the matrix of your  [[HDF5|Glossary]] or [[NetCDF|Glossary]] file.
+
+![](Icons/Icon_Target.png =20x) : the `Target` symbol
 
 Select the data-source element in your workspace and open it by clicking the eye button ![](Icons/Icon_Eye.png =20x). 
 
@@ -75,7 +77,7 @@ The **"Transport"** buttons should be familiar by standard audio-applications, w
 ![](Icons/Sonification_transport.png)
 
 ###The Log Window
-Keep an eye on [[the Log Window|Introduction]]. It displays actual calculated values and informs you about problems.
+Keep an eye on [[The Log Window|Introduction]]. It displays actual calculated values and informs you about problems.
 
 ![](Icons/Sonification_Log.png)
 

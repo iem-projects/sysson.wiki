@@ -19,7 +19,7 @@
 	* [[Screening the Data Source|Tutorial_explore data]] - 1D Plot - Histogram - Calculate Anomalies - Concatenate Matrix
 	* [[Synchronising Methods|Tutorial_synchronise]] - synchronising sliders
 	* [[Folders|Tutorial_folders]] - keep your workspace organised
-	* [[Convert Spreadsheet to netCDF|Tutorial_convert to netCDF]] - prepare your data
+	* [[Convert Spreadsheet to netCDF|Tutorial_convert]] - prepare your data
 	* [[Export Audio File|Tutorial_audioexport]] - record sonifications
 	* [[AudioGrapheme|Tutorial_audiographeme]] - add audio files to your project
 

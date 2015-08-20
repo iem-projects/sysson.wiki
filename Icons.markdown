@@ -10,7 +10,7 @@ Notice: All elements belong to the underlying computer music application [[Melli
 
 | Icon		      	| Name   			| Description|
 |:-------------:		|:----------------------------- |------------|
-|![Icon_Action](Icons\Icon_Action.png =30x)		 	| Action 		|Action (Code Editor)|
+|![[Icons/Icon_Action.png|width=30px]]		 	| Action 		|Action (Code Editor)|
 |![Icon_ArtifactStore](Icons\Icon_ArtifactStore.png =30x)	| ArtifactStore 	|Origin of Data Source File
 |![Icon_AudioGrapheme](Icons\Icon_AudioGrapheme.png =30x) 	| AudioGrapheme 	|Audio File
 |![Icon_Boolean](Icons\Icon_Boolean.png =30x) 		| Boolean		| Boolean Number
@@ -54,7 +54,7 @@ Notice: All elements belong to the underlying computer music application [[Melli
 ##Synth Graph Code##
 
 | Icon		      	| Name   			| Description|
-|:-------------:		|:----------------------------- |------------|
+|:-------------:	|:----------------------------- |------------|
 |![Icon_Apply](Icons\Icon_Apply.png =70x)	 		| Apply 	|  Adopts code every time it is modified.
 | ![Icon_Compile](Icons\Icon_Compile_grey.png =70x)  	| Compile	|Compiles code. |
 |![Icon_Compile-green](Icons\Icon_Compile_green.png =70x)	| Compile Success |Successful compiling of code.|
@@ -63,7 +63,7 @@ Notice: All elements belong to the underlying computer music application [[Melli
 ##Sliders##
 
 | Name	| Picture	  |Description|
-|:-----:|:------------: ||
+|:-----:|:---------------:|-----------|
 |Index| ![](Icons/Icon_Index-Zoom.png)		 |Index represents a **single number**. Shift the slider or choose a number in the number box to run through all possible values. |
 |Slice| ![](Icons/Icon_Slice-Zoom-Sides.png)		| Change the range of the dimension vector by shifting the lateral limiters of the slider or by choosing numbers in the number box.|
 |Stride| ![](Icons/Icon_Stride-Zoom.png) 	|Extracts every x^th data set. (e.g. for comparison of specific months within several years)|

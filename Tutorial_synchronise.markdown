@@ -21,7 +21,7 @@ Hold the left-mouse button and release it on the paper-clip symbol of the other 
 
 ![](Icons/Synchronise_first.png)
 
-You have to repeat this action for every side of the slider in case of the [[*Slice* Mode|Icons]]. You can now shift the edges of one slider, the second one changes its values accordingly. 
+You have to repeat this action for every side of the slider in case of the [[Slice Mode|Icons]]. You can now shift the edges of one slider, the second one changes its values accordingly. 
 
 ![](Icons/Synchronise_ready.png)
 

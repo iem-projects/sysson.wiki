@@ -21,5 +21,5 @@ Close the window.
 
 ###Export as Audio File
 
-Exports an [[audio file|Audioexport]] of the currently opened sonification element. 
+Exports an [[audio file|Tutorial_audioexport]] of the currently opened sonification element. 
 
