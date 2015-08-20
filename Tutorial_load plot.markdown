@@ -2,16 +2,18 @@
 
 In this section you will learn how to create a plot out of a three-dimensional data matrix.
 
+Back to [[Table of Contents|Table of Contents]].
+
 ---
 
 ##Rough Description
 
-- Add a plot element ![](Icons/Icon_Plot.png =20x) to your workspace by clicking the plus button ![Plus](Icons/Icon_Plus.png =20x)
-- Open the plot window by clicking the eye button ![](Icons/Icon_Eye.png =20x)
-- Load a data matrix to the target symbol ![](Icons/Icon_target.png =20x)
+- Add a plot element [[Icons/Icon_Plot.png|width=20px]] to your workspace by clicking the plus button [[Icons/Icon_Plus.png|width=20px]]
+- Open the plot window by clicking the eye button [[Icons/Icon_Eye.png|width=20px]]
+- Load a data matrix to the target symbol [[Icons/Icon_target.png|width=20px]]
 - Choose `index` for time dimensions
 - Choose `slice` for any other dimension you want to display (usually *longitude* and *latitude*)
-- Assign the dimensions to the paper-clip symbol ![](Icons/Icon_Paper-Clip.png =20x) indicated near the hand symbol ![](Icons/Icon_Hand.png =17x)
+- Assign the dimensions to the paper-clip symbol [[Icons/Icon_Paper-Clip.png|width=20px]] indicated near the hand symbol [[Icons/Icon_Hand.png|width=17px]]
 - Adjust the plot to your needs (zoom-in, change colourscheme...)
 ___
 
@@ -24,11 +26,11 @@ Have a look for a **one-dimensional vector** plot example [[here|Tutorial_explor
 
 Starting point for creating a **plot** is the workspace that is already filled with the **data you want to visualise**. Learn how to create a workspace [[here|Tutorial_load data]].
 
-Click the plus button ![Plus](Icons/Icon_Plus.png =20x) to **add a plot-object** to your project.
+Click the plus button [[Icons/Icon_Plus.png|width=20px]] to **add a plot-object** to your project.
 
 ![](Icons/Plot_add.png)
 
- Choose the plot symbol ![](Icons/Icon_Plot.png =20x) out of the list that will show up when clicking the plus button.
+ Choose the plot symbol [[Icons/Icon_Plot.png|width=20px]] out of the list that will show up when clicking the plus button.
 
 ![](Icons/Plot_object.png)
 
@@ -36,7 +38,7 @@ In the next step you are prompted to **name** your plot. You can also change the
 
 ![](Icons/Plot_name.png)
 
-To start editing the plot, select the plot object in the workspace and click on the eye button ![](Icons/Icon_Eye.png =20x).
+To start editing the plot, select the plot object in the workspace and click on the eye button [[Icons/Icon_Eye.png|width=20px]].
 
 ![](Icons/Plot_view.png)
 
@@ -44,11 +46,11 @@ The **plot window** opens, which is an empty mask so far. Visit [[The Plot Windo
 
 ![](Icons/Plot_empty.png)
 
-To **load data to your plot**, open [[the data source window|Data Source Window]] by selecting the desired data set in the workspace and clicking the eye button ![](Icons/Icon_Eye.png =20x). Select the **data matrix** of your choice, click once, hold the mousekey and drag it to the target symbol  ![](Icons/Icon_Target.png =20x) in the plot window. 
+To **load data to your plot**, open [[the data source window|Data Source Window]] by selecting the desired data set in the workspace and clicking the eye button [[Icons/Icon_Eye.png|width=20px]]. Select the **data matrix** of your choice, click once, hold the mousekey and drag it to the target symbol  [[Icons/Icon_Target.png|width=20px]] in the plot window. 
 
 ![](Icons/Plot_drag data.png)
 
-By moving the **mouse-cursor over the ![](Icons/Icon_Target.png =20x) target-symbol** it will change its look. Release the mouse-button over the target-symbol and the data will be assigned. The label changes according to its description in the data matrix.
+By moving the **mouse-cursor over the target symbol** [[Icons/Icon_Target.png|width=20px]] it will change its look. Release the mouse-button over the target-symbol and the data will be assigned. The label changes according to its description in the data matrix.
 
 ![](Icons/Plot_target zoom.png)
 
@@ -56,7 +58,7 @@ In the next step the plot mask is extended. In the lower left corner the **data 
 
 ![](Icons/Plot_dimensions.png)
 
-Click the plus button ![Plus](Icons/Icon_plus.png =20x) in the `Dimensions`-field. You have three possibilities now to choose, `Index`, `Slice` and `Stride`. 
+Click the plus button [[Icons/Icon_plus.png|width=20px]] in the `Dimensions`-field. You have three possibilities now to choose, `Index`, `Slice` and `Stride`. 
 
 For the **time**-dimension it is recommended to choose `Index` because the plot will be represented over time. 
 
@@ -70,7 +72,7 @@ Assign the `Y-Axis` and `X-Axis` to the according dimension. In this case the Y-
 
 ![](Icons/Plot_Slider X.png)
 
-Click the `Y-Axis` button, keep the mousebutton pressed, drag the mousepointer over the paper-clip symbol  ![](Icons/Icon_Paper-Clip.png =20x) of the *lat* (latitude) and drop the Y-Axis here.
+Click the `Y-Axis` button, keep the mousebutton pressed, drag the mousepointer over the paper-clip symbol  [[Icons/Icon_Paper-Clip.png|width=20px]] of the *lat* (latitude) and drop the Y-Axis here.
 
 ![](Icons/Plot_X-axis.png =150x)
 

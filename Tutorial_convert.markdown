@@ -1,6 +1,8 @@
 #Convert Spreadsheet to netCDF
 
 This sections describes how to convert a spreadsheet (e.g. excel sheets) to the [[netCDF|Glossary]] file format for further use in SysSon.
+
+Back to [[Table of Contents|Table of Contents]].
 ___
 
 ##Rough Description
@@ -8,7 +10,7 @@ ___
 - Follow **File / Convert / Spreadsheet to netCDF** in the menubar
 - Choose a spreadsheet (in the .xls file format) from your volume
 - Select the values of your reference (including the first cell with the name)
-- Click the plus button ![](Icons/Icon_Plus.png =20x) to add the new variable
+- Click the plus button [[Icons/Icon_Plus.png|width=20px]] to add the new variable
 - Fill the field `name`
 - Select the values of your data vector that is related to the reference
 - Name it
@@ -28,7 +30,7 @@ Select one sheet out of the file if multiple sheets exist.
 
 ![](Icons/Convert_sheet.png)
 
-Select the values in that column you want to be your reference, including the first cell with the name. Click the plus button ![](Icons/Icon_Plus.png =20x) to add the new variable.
+Select the values in that column you want to be your reference, including the first cell with the name. Click the plus button [[Icons/Icon_Plus.png|width=20px]] to add the new variable.
 
 ![](Icons/Convert_first.png)
 

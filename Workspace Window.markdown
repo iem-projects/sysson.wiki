@@ -1,6 +1,8 @@
 #The Workspace Window
 
 This section describes in detail the functionality of the Workspace Window. To get hands-on have a look at the [["Getting Started"|Table of Contents]] section.
+
+Back to [[Table of Contents|Table of Contents]].
 ___
 
 The Workspace Window is labeled with the name you give when saving the project.
@@ -11,10 +13,10 @@ Following **functions** can be directly used at this window:
 
 | Button		      									| Function   			| Description|
 |:-------------:|:-----------------------------: |------------|
-|![Icon_Plus](Icons\Icon_Plus.png)	| Add Element 		| Adds elements to your workspace.|
-| ![Icon_Minus](Icons\Icon_Minus.png)   | Remove Selected Element	| Deletes selected elements from your workspace.|
-|![Icon_Tool](Icons\Icon_Tool.png)	| Attributes Editor 	| Displays inherent attributes of the selected element.
-|![Icon_Eye](Icons\Icon_Eye.png) 	| View Selected Element		| Opens the selected element for editing or having a detailed view on its content.|
+|[[Icons/Icon_Plus.png|width=30px]]	| Add Element 		| Adds elements to your workspace.|
+| [[Icons/Icon_Minus.png|width=30px]]   | Remove Selected Element	| Deletes selected elements from your workspace.|
+|[[Icons/Icon_Tool.png|width=30px]]	| Attributes Editor 	| Displays inherent attributes of the selected element.
+|[[Icons\Icon_Eye.png|width=30px]] 	| View Selected Element		| Opens the selected element for editing or having a detailed view on its content.|
 
 
 

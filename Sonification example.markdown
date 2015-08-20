@@ -6,7 +6,7 @@ There are three default-areas in an empty sonification window.
 
 - The **"Controls"** give you the possibility to adjust dedicated parameters. 
 
-- The **"Transport"** buttons should be familiar by standard audio-applications, which allow you to *stop* [[Icons/Icon_Stop.png|width=20px]], *pause*  [[Icons/Icon_Pause.png|widht=20px]], *play* [[Icons/Icon_Play.png|widht=20px]]  and *mute* [[Icons/Icon_Mute.png|width=20px]] the sonification. 
+- The **"Transport"** buttons should be familiar by standard audio-applications, which allow you to *stop* [[Icons/Icon_Stop.png|width=20px]], *pause*  [[Icons/Icon_Pause.png|width=20px]], *play* [[Icons/Icon_Play.png|width=20px]]  and *mute* [[Icons/Icon_Mute.png|width=20px]] the sonification. 
 
 ![](Icons/Sonification_window-naming.png)
 
@@ -46,7 +46,7 @@ To **change the indexes** of the regions, you can either use the **sliders**, **
 
 ![](Icons/Sonification_mapping-dimensions-fill.png)
 
-Besides the hand symbol  [[Icons/Icon_Hand.png|width=20px]] you will see buttons like `time` and `lon`. This one you have to adjust to the paper-clip symbol  [[Icons/Icon_Paper-Clip.png|widht=20px]] next to the according label (`time` belongs to "**time**", `lon` belongs to "**lon**".)
+Besides the hand symbol  [[Icons/Icon_Hand.png|width=20px]] you will see buttons like `time` and `lon`. This one you have to adjust to the paper-clip symbol  [[Icons/Icon_Paper-Clip.png|width=20px]] next to the according label (`time` belongs to "**time**", `lon` belongs to "**lon**".)
 
 Press the button and hold it. Drag and drop it above the paper-clip symbol. 
 

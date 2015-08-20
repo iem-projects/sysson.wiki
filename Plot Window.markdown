@@ -1,6 +1,8 @@
 # The Plot Window
 
 This section describes in detail the functionality of the Plot Window. To get hands-on have a look at the [["Getting Started"|Table of Contents]] section.
+
+Back to [[Table of Contents|Table of Contents]].
 ___
 
 The Plot Window is labeled with the name you gave the plot object in your [[workspace|Introduction]].

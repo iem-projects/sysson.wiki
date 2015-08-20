@@ -1,6 +1,8 @@
 #The Data Source Window
 
 This section describes in detail the functionality of the Data Source Window. To get hands-on have a look at the [["Getting Started"|Table of Contents]] section.
+
+Back to [[Table of Contents|Table of Contents]].
 ___
 
 The Data Source Window is labeled with the data source's filename.

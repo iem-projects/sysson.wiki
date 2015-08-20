@@ -1,6 +1,8 @@
 #The Start Window
 
 This section describes in detail the functionality of the Start Window.
+
+Back to [[Table of Contents|Table of Contents]].
 ___
 
 The Start Window is the first one to appear when starting the SysSon program and is labeled as "SysSon" including the currently used version number. 

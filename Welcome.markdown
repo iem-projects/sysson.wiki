@@ -11,4 +11,4 @@ For further information about the **SysSon Project** visit the [SysSon homepage]
 **Sound examples** are presented on the project's [Soundcloud](https://soundcloud.com/syssonproject) account.
 
 
-[[**Table of Contents**|Table of Contents]]
+[[Table of Contents|Table of Contents]]

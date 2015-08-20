@@ -1,9 +1,11 @@
 #Export Audio File
 
 This section describes how to export an audio file of an existing sonification.
+
+Back to [[Table of Contents|Table of Contents]].
 ___
 
-Open an already existing sonification element ![](Icons/Icon_Sonification.png =20x) in your workspace. 
+Open an already existing sonification element [[Icons/Icon_Sonification.png|width=20px]] in your workspace. 
 
 Follow **File / Export as Audio File** in the menu. 
 

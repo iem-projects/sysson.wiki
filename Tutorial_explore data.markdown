@@ -2,12 +2,14 @@
 
 This section shows the various possibilities of data screening implemented in SysSon.
 
+Back to [[Table of Contents|Table of Contents]].
+
 ---
 
 ##Rough Guide
 
-- Select the data source element ![](Icons/Icon_DataSource.png =20x) in your workspace
-- Click the eye button ![Eye](Icons/Icon_Eye.png =20x) to get a detailed view
+- Select the data source element [[Icons/Icon_DataSource.png|width=20px]] in your workspace
+- Click the eye button [[Icons/Icon_Eye.png|width=20px]] to get a detailed view
 - Select any one-dimensional data-vector and **plot** it by following **Action / Plot 1D...** in the menu bar
 - Plot a **histogram** by following **Actions / Plot Distributions... **
 - **Calculate anomalies** by following **Actions / Calculate Anomalies... **
@@ -21,7 +23,7 @@ Visit [[The Data Source Window|Data Source Window]] to get an overview of its fu
 
 Starting point for **screening** your data is the [[workspace|Introduction]] that is already filled with the data sources of your choice. Learn how to load data to your workspace [[here|Tutorial_load data]].
 
-Select the data source of your choice and click the eye button ![](Icons/Icon_Eye.png =20x) to open it for a detailed view. 
+Select the data source of your choice and click the eye button [[Icons/Icon_Eye.png|width=20px]] to open it for a detailed view. 
 
 ![](Icons/Data_view.png)
 
@@ -61,6 +63,6 @@ Choose a file location on your volume. A file in the [[netCDF|Glossary]] format 
 
 ##Concatenate Matrix
 
-Select the first matrix in [[The Data Source Window|Introduction]] and follow **Action / Concatenate Matrix... ** in the menu bar. Select the second matrix out of its data source window and drag and drop the matrix into the second target sign ![](Icons/Icon_Target.png =20x). Press `Concatenate` and save the new matrix in the [[netCDF|Glossary]] format on your volume.
+Select the first matrix in [[The Data Source Window|Introduction]] and follow **Action / Concatenate Matrix... ** in the menu bar. Select the second matrix out of its data source window and drag and drop the matrix into the second target sign [[Icons/Icon_Target.png|width=20px]]. Press `Concatenate` and save the new matrix in the [[netCDF|Glossary]] format on your volume.
 
 ![](Icons/Data_Concatenate.png)

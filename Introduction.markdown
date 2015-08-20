@@ -2,6 +2,8 @@
 
 The framework provides a rich application programming interface (API) which interlinks data I/O, visual and auditory display. A standalone application provides both a **graphical user interface** and a **text based shell** for the Scala language. As input format, the [[Network Common Data Form (NetCDF)|Glossary]] is used. The framework functions both as analysis tool for the climate scientists via a graphical user interface and development environment for the soniﬁcation design using a text editor.
 
+Back to [[Table of Contents|Table of Contents]].
+
 ##Overview of the GUI
 
 

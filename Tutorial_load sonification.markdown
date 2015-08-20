@@ -2,14 +2,16 @@
 
 This section describes how to use the Sonification Element.
 
+Back to [[Table of Contents|Table of Contents]].
+
 ---
 
 ##Rough Description
 
-- Add a sonification element ![](Icons/Icon_sonification.png =20x) to the workspace by clicking the plus button ![Plus](Icons/Icon_Plus.png =20x)
+- Add a sonification element [[Icons/Icon_sonification.png|width=20px]] to the workspace by clicking the plus button [[Icons/Icon_Plus.png|width=20px]]
 - Give it a name
-- Open it by clicking the eye button ![](Icons/Icon_eye.png =20x) 
-- Create a sonification by clicking the pencil button ![](Icons/Icon_Edit_Code.png =20x)
+- Open it by clicking the eye button [[Icons/Icon_eye.png|width=20px]] 
+- Create a sonification by clicking the pencil button [[Icons/Icon_Edit_Code.png|width=20px]]
 - Edit your code in the [[edith synth graph|Tutorial_load code]]
 
 Have a look at the [[Sonification Examples|Table of Contents]] section to get an idea of working sonifications.
@@ -20,11 +22,11 @@ Starting point for creating a **sonification** is the [[workspace|Introduction]]
 
 ![](Icons/Sonification_start.png)
 
-Click the plus button  ![](Icons/Icon_Plus.png =20x) to add a **sonification-element** ![](Icons/Icon_sonification.png =20x) to your project. 
+Click the plus button  [[Icons/Icon_Plus.png|width=20px]] to add a **sonification-element** [[Icons/Icon_sonification.png|width=20px]] to your project. 
 
 ![](Icons/Sonification_add.png)
 
-Choose "Sonification"  ![](Icons/Icon_Sonification.png =20x)  out of the list that will show up when clicking the plus button.
+Choose "Sonification"  [[Icons/Icon_Sonification.png|width=20px]]  out of the list that will show up when clicking the plus button.
 
 ![](Icons/Sonification_object.png)
 
@@ -36,7 +38,7 @@ The sonification- element appears in your workspace. You can also **change the n
 
 ![](Icons/Sonification_change-name.png)
 
-Select the sonification-object and click the eye button ![Eye](Icons/Icon_Eye.png =20x) to open it.
+Select the sonification-object and click the eye button [[Icons/Icon_Eye.png|width=20px]] to open it.
 
 ![](Icons/Sonification_view.png)
 
@@ -48,11 +50,11 @@ There are three default-areas:
 
 **"Controls"** will give you the possibility to adjust dedicated parameters.
 
-The **"Transport"** buttons should be familiar by several audio-applications. They allow you to *stop* ![](Icons/Icon_Stop.png =20x), *pause* ![](Icons/Icon_Pause.png =20x), *play* ![](Icons/Icon_Play.png =20x) and *mute* ![](Icons/Icon_Mute.png =20x) the sonification.
+The **"Transport"** buttons should be familiar by several audio-applications. They allow you to *stop* [[Icons/Icon_Stop.png|width=20px]], *pause* [[Icons/Icon_Pause.png|width=20px]], *play* [[Icons/Icon_Play.png|width=20px]] and *mute* [[Icons/Icon_Mute.png|width=20px]] the sonification.
 
 ![](Icons/Sonification_window-naming.png)
 
-To get started with a new sonification click the "Edit Synth Graph" ![Notepad](Icons/Icon_Edit_Code.png =20x) button. Learn how to get started with **coding** [[here|Tutorial_load code]].
+To get started with a new sonification click the "Edit Synth Graph" [[Icons/Icon_Edit_Code.png|width=20px]] button. Learn how to get started with **coding** [[here|Tutorial_load code]].
 
 ![](Icons/Sonification_notepad.png)
 

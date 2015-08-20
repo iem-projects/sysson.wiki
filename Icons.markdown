@@ -4,6 +4,8 @@ In this section an overview of the all appearing icons is given.
 
 Notice: All elements belong to the underlying computer music application [[Mellite|Glossary]]. Some of them are not essential for the use in SysSon but are mentioned here for completeness.
 
+Back to [[Table of Contents|Table of Contents]].
+
 ---
 
 ##Workspace##
@@ -11,7 +13,7 @@ Notice: All elements belong to the underlying computer music application [[Melli
 | Icon		      	| Name   			| Description|
 |:-------------:		|:----------------------------- |------------|
 |[[Icons/Icon_Action.png|width=30px]]		 	| Action 		|Action (Code Editor)|
-|[Icons/Icon_ArtifactStore.png|width=30px]]	| ArtifactStore 	|Origin of Data Source File
+|[[Icons/Icon_ArtifactStore.png|width=30px]]	| ArtifactStore 	|Origin of Data Source File
 |[[Icons/Icon_AudioGrapheme.png|width=30px]] 	| AudioGrapheme 	|Audio File
 |[[Icons/Icon_Boolean.png|width=30px]] 		| Boolean		| Boolean Number
 |[[Icons/Icon_Code.png|width=30px]]			| Code 			| Code Editor|
@@ -32,7 +34,7 @@ Notice: All elements belong to the underlying computer music application [[Melli
 
 | Icon		      									| Name   			| Description|
 |:-------------:|:----------------------------- |------------|
-|[[Icons/Icon_Plus.|width=30px]]	| Add Element 		| Adds elements to your workspace.|
+|[[Icons/Icon_Plus.png|width=30px]]	| Add Element 		| Adds elements to your workspace.|
 | [[Icons/Icon_Minus.png|width=30px]]   | Remove Selected Element	| Deletes selected elements from your workspace.|
 |[[Icons/Icon_Tool.png|width=30px]]	| Attributes Editor 	|Displays inherent attributes of the selected element.|
 |[[Icons/Icon_Eye.png|width=30px]] 	| View Selected Element		| Opens the selected element for editing or having a detailed view on its content.|
@@ -43,7 +45,7 @@ Notice: All elements belong to the underlying computer music application [[Melli
 |:-------------:		|:----------------------------- |------------|
 |[[Icons/Icon_Stop.png|width=30px]]		| Stop 		| Stop playing audio |
 | [[Icons/Icon_Play.png|width=30px]]   		| Play		| Play audio|
-|![[Icons/Icon_Pause.png|width=30px]]		| Pause 	| Pause playing audio|
+|[[Icons/Icon_Pause.png|width=30px]]		| Pause 	| Pause playing audio|
 |[[Icons/Icon_Mute.png|width=30px]] 		| Mute		| Mute playing audio|
 |[[Icons/Icon_Tool.png|width=30px]] 		| Edit Proc Attributes	|Edit and display inherent attributes of the underlying process.|
 |[[Icons/Icon_Edit_Code.png|width=30px]] 	| Edit Synth Graph	|Code Editor.|

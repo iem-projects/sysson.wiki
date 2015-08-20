@@ -1,6 +1,8 @@
 #The Sonification Window
 
 This section describes in detail the functionality of the Sonification Window. To get hands-on have a look at the [["Getting Started"|Table of Contents]] section.
+
+Back to [[Table of Contents|Table of Contents]].
 ___
 
 The Sonification Window is labeled with the name you gave it in your [[workspace|Introduction]].
