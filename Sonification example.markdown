@@ -6,7 +6,7 @@ There are three default-areas in an empty sonification window.
 
 - The **"Controls"** give you the possibility to adjust dedicated parameters. 
 
-- The **"Transport"** buttons should be familiar by standard audio-applications, which allow you to `Stop`, `Pause`, `Play` and `Mute` the sonification. 
+- The **"Transport"** buttons should be familiar by standard audio-applications, which allow you to *stop* [[Icons/Icon_Stop.png|width=20px]], *pause*  [[Icons/Icon_Pause.png|widht=20px]], *play* [[Icons/Icon_Play.png|widht=20px]]  and *mute* [[Icons/Icon_Mute.png|width=20px]] the sonification. 
 
 ![](Icons/Sonification_window-naming.png)
 
@@ -16,13 +16,11 @@ Dependend on your code in the [[Synth Graph Code Window|Tutorial_load code]] the
 
 ###The Mapping Area###
 
-The *Mapping Area* allows you to **load data** to the sonification element. The `Target` symbol takes the matrix of your  [[HDF5|Glossary]] or [[NetCDF|Glossary]] file.
+The *Mapping Area* allows you to **load data** to the sonification element. The target symbol [[Icons/Icon_Target.png|width=20px]] takes the matrix of your  [[HDF5|Glossary]] or [[NetCDF|Glossary]] file.
 
-![](Icons/Icon_Target.png =20x) : the `Target` symbol
+Select the data-source element in your workspace and open it by clicking the eye button [[Icons/Icon_Eye.png|width=20px]]. 
 
-Select the data-source element in your workspace and open it by clicking the eye button ![](Icons/Icon_Eye.png =20x). 
-
-Choose the data-matrix by selecting the according line. Press the left mouse-button, hold it. Drag the data above the **target** symbol ![](Icons/Icon_Target.png =20x), the mouse-pointer will change its look. Drop the data matrix there. 
+Choose the data-matrix by selecting the according line. Press the left mouse-button, hold it. Drag the data above the **target** symbol [[Icons/Icon_Target.png|width=20px]], the mouse-pointer will change its look. Drop the data matrix there. 
 
 ![](Icons/Sonification_load data.png)
 
@@ -34,7 +32,7 @@ Right after assigning, the name of the data-matrix is displayed in the descripti
 
 ![](Icons/Sonification_mapping-data-loaded.png)
 
-Click the plus button ![](Icons/Icon_Plus.png =20x) ("Add New Reduction") beside each dimension label.
+Click the plus button [[Icons/Icon_Plus.png|width=20px]] ("Add New Reduction") beside each dimension label.
 
 ![](Icons/Sonification_mapping-dimension-add.png)
 
@@ -48,7 +46,7 @@ To **change the indexes** of the regions, you can either use the **sliders**, **
 
 ![](Icons/Sonification_mapping-dimensions-fill.png)
 
-Besides the hand symbol  ![](Icons/Icon_Hand.png =20x) you will see buttons like `time` and `lon`. This one you have to adjust to the paper-clip symbol  ![](Icons/Icon_Paper-Clip.png =20x) next to the according label (`time` belongs to "**time**", `lon` belongs to "**lon**".)
+Besides the hand symbol  [[Icons/Icon_Hand.png|width=20px]] you will see buttons like `time` and `lon`. This one you have to adjust to the paper-clip symbol  [[Icons/Icon_Paper-Clip.png|widht=20px]] next to the according label (`time` belongs to "**time**", `lon` belongs to "**lon**".)
 
 Press the button and hold it. Drag and drop it above the paper-clip symbol. 
 
@@ -72,7 +70,7 @@ Every *UserValue* in your code will create a **control** element. You can adjust
 
 ###Transport
 
-The **"Transport"** buttons should be familiar by standard audio-applications, which allow you to *stop* ![](Icons/Icon_Stop.png =20x), *pause*  ![](Icons/Icon_Pause.png =20x), *play* ![](Icons/Icon_Play.png =20x)  and *mute* ![](Icons/Icon_Mute.png =20x) the sonification.
+The **"Transport"** buttons should be familiar by standard audio-applications, which allow you to *stop* [[Icons/Icon_Stop.png|width=20px]], *pause*  [[Icons/Icon_Pause.png|widht=20px]], *play* [[Icons/Icon_Play.png|widht=20px]]  and *mute* [[Icons/Icon_Mute.png|width=20px]] the sonification.
 
 ![](Icons/Sonification_transport.png)
 

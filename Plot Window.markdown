@@ -13,12 +13,12 @@ Following **functions** can be directly used at this window:
 |:-------------:|:----------------------------- |------------|
 | Map Overlay 		| Overlays the plot with the earth's map.|
 | Palette	|Allows the selection of different coloure schemes.|
-| ![](Icons/Icon_Target.png =30x)|Receives a data matrix. |
-|![](Icons/Icon_Plus.png =30x)| Opens a drop-down list for dimension-region selection.
-|![](Icons/Icon_Minus.png =30x)| Closes the chosen dimension-region selection.
+| [[Icons/Icon_Target.png|width=30px]]|Receives a data matrix. |
+|[[Icons/Icon_Plus.png|width=30px]]| Opens a drop-down list for dimension-region selection.
+|[[Icons/Icon_Minus.png|width=30px]]| Closes the chosen dimension-region selection.
 |`X-Axis`| Assigns the X-Axis of the plot to the corresponding dimension (paper-clip symbol).   |
 |`Y-Axis`| Assigns the Y-Axis of the plot to the corresponding dimension (paper-clip symbol).|
-|![](Icons/Icon_Paper-Clip.png =30x)| Receives `Y-Axis` and `X-Axis` assignments.
+|[[Icons/Icon_Paper-Clip.png|width=30px]]| Receives `Y-Axis` and `X-Axis` assignments.
 
 #The Menu Bar
 
