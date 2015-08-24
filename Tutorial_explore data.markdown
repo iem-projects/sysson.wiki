@@ -47,7 +47,7 @@ There is a **zoom-in** function to get a detailed view. Left-click and drag a re
 
 ##Histogram
 
-Get an overview of the **data distribution** by following **Action / Plot Distribution... ** in the menu bar. A **histogram** and a **cumulative histogram** will give you further information about the selected data vector. 
+Get an overview of the **data distribution** by following **Action / Plot Distribution...** in the menu bar. A **histogram** and a **cumulative histogram** will give you further information about the selected data vector. 
 
 Zoom-in and zoom-out to select an area of interest. 
 
@@ -55,7 +55,7 @@ Zoom-in and zoom-out to select an area of interest.
 
 ##Calculate Anomalies
 
-For some applications it can be interesting to calculate the **anomalies** of the data. Follow **Actions / Calculate Anomalies ... ** to start the process. A dialogue window will inform you about the assumptions that will be made to give you a reasonable output. Select the "Average Years" according to your needs and click `OK` to go on. 
+For some applications it can be interesting to calculate the **anomalies** of the data. Follow **Actions / Calculate Anomalies...** to start the process. A dialogue window will inform you about the assumptions that will be made to give you a reasonable output. Select the "Average Years" according to your needs and click `OK` to go on. 
 
 Choose a file location on your volume. A file in the [[netCDF|Glossary]] format will be stored. [[The Log-Window|Introduction]] will keep you informed if the calculating process is concluded. 
 
@@ -63,6 +63,6 @@ Choose a file location on your volume. A file in the [[netCDF|Glossary]] format 
 
 ##Concatenate Matrix
 
-Select the first matrix in [[The Data Source Window|Introduction]] and follow **Action / Concatenate Matrix... ** in the menu bar. Select the second matrix out of its data source window and drag and drop the matrix into the second target sign [[Icons/Icon_Target.png|width=20px]]. Press `Concatenate` and save the new matrix in the [[netCDF|Glossary]] format on your volume.
+Select the first matrix in [[The Data Source Window|Introduction]] and follow **Action / Concatenate Matrix...** in the menu bar. Select the second matrix out of its data source window and drag and drop the matrix into the second target sign [[Icons/Icon_Target.png|width=20px]]. Press `Concatenate` and save the new matrix in the [[netCDF|Glossary]] format on your volume.
 
 ![](Icons/Data_Concatenate.png)

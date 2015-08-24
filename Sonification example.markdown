@@ -1,5 +1,9 @@
 ##An Example for 3D Data Sonification##
 
+This section describes the realisation of a sonification with a three dimensional data-set. It shows how to add data to the sonification tool and what possibilities there are to adjust different parameters.
+
+Back to [[Table of Contents|Table of Contents]].
+___
 There are three default-areas in an empty sonification window. 
 
 - The **"Mapping area"** is the the area where your data is loaded. 
@@ -70,7 +74,7 @@ Every *UserValue* in your code will create a **control** element. You can adjust
 
 ###Transport
 
-The **"Transport"** buttons should be familiar by standard audio-applications, which allow you to *stop* [[Icons/Icon_Stop.png|width=20px]], *pause*  [[Icons/Icon_Pause.png|widht=20px]], *play* [[Icons/Icon_Play.png|widht=20px]]  and *mute* [[Icons/Icon_Mute.png|width=20px]] the sonification.
+The **"Transport"** buttons should be familiar by standard audio-applications, which allow you to *stop* [[Icons/Icon_Stop.png|width=20px]], *pause*  [[Icons/Icon_Pause.png|width=20px]], *play* [[Icons/Icon_Play.png|width=20px]]  and *mute* [[Icons/Icon_Mute.png|width=20px]] the sonification.
 
 ![](Icons/Sonification_transport.png)
 

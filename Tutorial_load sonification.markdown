@@ -8,9 +8,9 @@ Back to [[Table of Contents|Table of Contents]].
 
 ##Rough Description
 
-- Add a sonification element [[Icons/Icon_sonification.png|width=20px]] to the workspace by clicking the plus button [[Icons/Icon_Plus.png|width=20px]]
+- Add a sonification element [[Icons/Icon_Sonification.png|width=20px]] to the workspace by clicking the plus button [[Icons/Icon_Plus.png|width=20px]]
 - Give it a name
-- Open it by clicking the eye button [[Icons/Icon_eye.png|width=20px]] 
+- Open it by clicking the eye button [[Icons/Icon_Eye.png|width=20px]] 
 - Create a sonification by clicking the pencil button [[Icons/Icon_Edit_Code.png|width=20px]]
 - Edit your code in the [[edith synth graph|Tutorial_load code]]
 
@@ -22,7 +22,7 @@ Starting point for creating a **sonification** is the [[workspace|Introduction]]
 
 ![](Icons/Sonification_start.png)
 
-Click the plus button  [[Icons/Icon_Plus.png|width=20px]] to add a **sonification-element** [[Icons/Icon_sonification.png|width=20px]] to your project. 
+Click the plus button  [[Icons/Icon_Plus.png|width=20px]] to add a **sonification-element** [[Icons/Icon_Sonification.png|width=20px]] to your project. 
 
 ![](Icons/Sonification_add.png)
 

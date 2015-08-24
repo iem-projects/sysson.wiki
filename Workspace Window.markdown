@@ -16,7 +16,7 @@ Following **functions** can be directly used at this window:
 |[[Icons/Icon_Plus.png|width=30px]]	| Add Element 		| Adds elements to your workspace.|
 | [[Icons/Icon_Minus.png|width=30px]]   | Remove Selected Element	| Deletes selected elements from your workspace.|
 |[[Icons/Icon_Tool.png|width=30px]]	| Attributes Editor 	| Displays inherent attributes of the selected element.
-|[[Icons\Icon_Eye.png|width=30px]] 	| View Selected Element		| Opens the selected element for editing or having a detailed view on its content.|
+|[[Icons/Icon_Eye.png|width=30px]] 	| View Selected Element		| Opens the selected element for editing or having a detailed view on its content.|
 
 
 

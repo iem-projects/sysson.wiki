@@ -10,13 +10,11 @@ Back to [[Table of Contents|Table of Contents]].
 
 - Add a plot element [[Icons/Icon_Plot.png|width=20px]] to your workspace by clicking the plus button [[Icons/Icon_Plus.png|width=20px]]
 - Open the plot window by clicking the eye button [[Icons/Icon_Eye.png|width=20px]]
-- Load a data matrix to the target symbol [[Icons/Icon_target.png|width=20px]]
+- Load a data matrix to the target symbol [[Icons/Icon_Target.png|width=20px]]
 - Choose `index` for time dimensions
 - Choose `slice` for any other dimension you want to display (usually *longitude* and *latitude*)
 - Assign the dimensions to the paper-clip symbol [[Icons/Icon_Paper-Clip.png|width=20px]] indicated near the hand symbol [[Icons/Icon_Hand.png|width=17px]]
 - Adjust the plot to your needs (zoom-in, change colourscheme...)
-___
-
 
 Visit [[The Plot Window|Plot Window]] to get an overview of its functionality.
 
@@ -58,7 +56,7 @@ In the next step the plot mask is extended. In the lower left corner the **data 
 
 ![](Icons/Plot_dimensions.png)
 
-Click the plus button [[Icons/Icon_plus.png|width=20px]] in the `Dimensions`-field. You have three possibilities now to choose, `Index`, `Slice` and `Stride`. 
+Click the plus button [[Icons/Icon_Plus.png|width=20px]] in the `Dimensions`-field. You have three possibilities now to choose, `Index`, `Slice` and `Stride`. 
 
 For the **time**-dimension it is recommended to choose `Index` because the plot will be represented over time. 
 

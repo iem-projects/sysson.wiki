@@ -20,7 +20,7 @@ Starting point for editing **code** is the sonification window you already creat
 
 The sonification window is an empty mask so far. You are able to fill the mask to your needs by entering code in the [[Synth Graph Code Editor|Introduction]] using the programming language [[ScalaCollider|Glossary]]. Have a look at the [[sonification example|Sonification example]] to get an idea of a working sonification.
 
-Click the "Edit Synth Graph" button [[Icons/Icon_Edit_Code.png|widht=20px]]  to get started with **coding**. 
+Click the "Edit Synth Graph" button [[Icons/Icon_Edit_Code.png|width=20px]]  to get started with **coding**. 
 
 ![](Icons/Code_Sonification-empty.png)
 

@@ -7,7 +7,7 @@ Back to [[Table of Contents|Table of Contents]].
 ---
 ##Rough Description
 
-- Click one paper-clip symbol [[Icons/Icon_paper-clip.png|width=20px]] besides the slider 
+- Click one paper-clip symbol [[Icons/Icon_Paper-Clip.png|width=20px]] besides the slider 
 - Hold left mouse-button
 - Release the mouse-button above the paper-clip symbol of the slider you want to be synchronised
 
@@ -17,7 +17,7 @@ Back to [[Table of Contents|Table of Contents]].
 
 This is an example of how to synchronise sliders in the Sonification Window. If you have multiple data streams appearing in your sonifiation tool you may wish to synchronise the sliders of equal relations (e.g. equal time regions etc.). 
 
-To synchronise the sliders click the paper-clip symbol [[Icons/Icon_paper-clip.png|width=20px]] besides the slider you want to be sychronised. 
+To synchronise the sliders click the paper-clip symbol [[Icons/Icon_Paper-Clip.png|width=20px]] besides the slider you want to be sychronised. 
 
 Hold the left-mouse button and release it on the paper-clip symbol of the other slider. 
 
