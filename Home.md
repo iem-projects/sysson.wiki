@@ -7,3 +7,5 @@ Welcome to the SysSon wiki. Here you find information on how to get started with
 [[Installation]]
 
 [[ClimateByEar]]
+
+[[ReleaseWorkshop]]
