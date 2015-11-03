@@ -6,6 +6,8 @@ This document describes how to install the SysSon software on a new computer. Sy
 
 ### Java Development Kit (JDK)
 
+[[Icons/java_128px.png|width=64px]]
+
 SysSon requires the Java Development Kit (JDK). The supported Java version is 6 or higher. We have tested SysSon with OpenJDK 6, Apple JDK 6, OpenJDK 7 and Oracle JDK 8.
 
 #### Determining Existing Version
@@ -64,7 +66,9 @@ There is not direct link on the SuperCollider website. Please go directly to htt
 
 ## Getting a Binary
 
-Readily compiled binaries for all platforms are available at the [GitHub Releases Page](https://github.com/iem-projects/sysson/releases/). After downloading and un-zipping, you find the executable jar file `SysSon.jar`, a launcher script `SysSon.command` or an OS X application `SysSon.app`. **TO-DO** THIS NEED UPDATE.
+[[Icons/sysson_128px.png|width=64px]]
+
+Readily compiled SysSon binaries for all platforms are available at the [GitHub Releases Page](https://github.com/iem-projects/sysson/releases/). After downloading and un-zipping, you find the executable jar file `SysSon.jar`, a launcher script `SysSon.command` or an OS X application `SysSon.app`. **TO-DO** THIS NEED UPDATE.
 
 ## Building from Source
 
