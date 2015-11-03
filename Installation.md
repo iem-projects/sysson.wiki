@@ -6,7 +6,7 @@ This document describes how to install the SysSon software on a new computer. Sy
 
 ### Java Development Kit (JDK)
 
-SysSon requires alternatively a Java runtime (JRE) or a full Java development kit (JDK). The supported Java version is 6 or higher. We have tested SysSon with OpenJDK 6, Apple JDK 6, OpenJDK 7 and Oracle JDK 8.
+SysSon requires the Java Development Kit (JDK). The supported Java version is 6 or higher. We have tested SysSon with OpenJDK 6, Apple JDK 6, OpenJDK 7 and Oracle JDK 8.
 
 #### Determining Existing Version
 
