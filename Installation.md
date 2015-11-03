@@ -48,7 +48,7 @@ For example, on Debian you may find `1:3.6.6~repack-2-1` and `1:3.6.3~repack-7`.
 
     sudo apt-get install supercollider=1:3.6.3~repack-7
 
-(or the appropriate version string for 3.6.5 or older on Ubuntu). If you prefer a graphical tool, here is tutorial for Ubuntu: http://www.howtogeek.com/117929/how-to-downgrade-packages-on-ubuntu/
+(or the appropriate version string for 3.6.5 or older on Ubuntu). If you prefer a graphical tool, here is a tutorial for Ubuntu: http://www.howtogeek.com/117929/how-to-downgrade-packages-on-ubuntu/
 
 You may then also want to inhibit automatic updates of SuperCollider which would proceed to the broken 3.6.6:
 
