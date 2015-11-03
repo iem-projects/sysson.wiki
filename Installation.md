@@ -30,6 +30,8 @@ The installation process depends on your operating system. The easiest way is th
 
 ### SuperCollider
 
+[[Icons/supercollider_128px.png|width=64px]]
+
 SuperCollider is a sound synthesis server used by SysSon. The official website is https://supercollider.github.io/. Here you can find download and installation instructions.
 
 **VERY IMPORTANT:** As of this writing, the latest released version is 3.6.6 which is **defect** as multi-channel file streaming does not work and SysSon relies on this feature! If you have this version, please remove it! You must install an older 3.6.x version. Pre-releases of the upcoming version 3.7 may be available, but these have not been tested with SysSon yet, so we cannot recommend their installation at this point.
