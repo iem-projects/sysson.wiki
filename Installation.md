@@ -73,7 +73,7 @@ There is not direct link on the SuperCollider website. Please go directly to htt
 
 [[Icons/sysson_128px.png|width=64px]]
 
-Readily compiled SysSon binaries for all platforms are available at the [GitHub Releases Page](https://github.com/iem-projects/sysson/releases/). After downloading and un-zipping, you find the executable jar file `SysSon.jar`, a launcher script `SysSon.command` or an OS X application `SysSon.app`. **TO-DO** THIS NEED UPDATE.
+Readily compiled SysSon binaries for all platforms are available at the [GitHub Releases Page](https://github.com/iem-projects/sysson/releases/latest). After downloading and un-zipping, you find the executable jar file `SysSon.jar`, a launcher script `SysSon.command` or an OS X application `SysSon.app`. **TO-DO** THIS NEED UPDATE.
 
 ## Building from Source
 
