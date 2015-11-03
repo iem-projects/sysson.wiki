@@ -1,6 +1,6 @@
 # Installation
 
-This document describes how to install the SysSon software on a new computer. SysSon depends on a prior installation of Java and SuperCollider. This is explained in the section [Preconditions](#Preconditions). SysSon itself may then be either obtained as an already compiled [Binary](#Getting a Binary) (a simple process) or compiled from [Source Code](#Building from Source) (a more involved process). After the installation, you can learn how to [Run](#Running) the application.
+This document describes how to install the SysSon software on a new computer. SysSon depends on a prior installation of Java and SuperCollider. This is explained in the section [Preconditions](#preconditions). SysSon itself may then be either obtained as an already compiled [Binary](#getting-a-binary) (a simple process) or compiled from [Source Code](#building-from-source) (a more involved process). After the installation, you can learn how to [Run](#running) the application.
 
 ## Preconditions
 
@@ -52,13 +52,15 @@ You may then also want to inhibit automatic updates of SuperCollider which would
 
     sudo apt-mark hold supercollider
 
+If you want to build SuperCollider from source, we have compiled the required steps to build 3.6.5 on Debian here: https://gist.github.com/Sciss/0567b4236a1a9450265b
+
 #### Windows
 
 There is not direct link on the SuperCollider website. Please go directly to http://sourceforge.net/projects/supercollider/files/Windows/3.6/ and download version 3.6.5.
 
 ## Getting a Binary
 
-We provide a readily compiled binary for all platforms at the [GitHub Releases Page](https://github.com/iem-projects/sysson/releases/tag/v0.9.0). After downloading and un-zipping, you find the executable jar file `SysSon.jar`, a launcher script `SysSon.command` or an OS X application `SysSon.app`.
+Readily compiled binaries for all platforms are available at the [GitHub Releases Page](https://github.com/iem-projects/sysson/releases/). After downloading and un-zipping, you find the executable jar file `SysSon.jar`, a launcher script `SysSon.command` or an OS X application `SysSon.app`. **TO-DO** THIS NEED UPDATE.
 
 ## Building from Source
 
@@ -88,17 +90,13 @@ If you do not want to use the sbt shell script (e.g. on Windows) and you have in
 
     sbt assembly
 
-The first time you run this, it will take a while, because the only bit on your computer initially is the sbt launcher. The launcher will download and install the full sbt build-tool, then the Scala compiler and Scala library, followed by the libraries on which SysSon depends, and finally it will start compiling SysSon.
+The first time you run this, it will take a while, because the launcher will download and install the full sbt build-tool, then the Scala compiler and Scala library, followed by the libraries on which SysSon depends, and finally it will start compiling SysSon. Successive builds should be much faster.
 
 When sbt successfully finishes, you have a self-contained executable jar file `SysSon.jar` in your installation directory.
 
-On __OS X__, alternatively an application bundle can be created via
-
-    ./sbt appbundle
-
-(This requires that you have developer tools installed. If it doesn't work, fall back to the `assembly` task).
-
 ## Running
+
+**TO-DO** THIS NEEDS UPDATE.
 
 From a shell, you can run the application like this:
 
@@ -119,5 +117,3 @@ __On Linux__, have a look at `SysSon.desktop` for a clickable dock icon. For sta
     vi ~/.local/share/applications/SysSon.desktop
 
 Adjust the paths in the lines starting with `Exec` and `Icon` to reflect the actual installation location on your computer. You should then be able to add SysSon to your desktop manager's dock.
-
-__On OS X__, you can use the application bundle `SysSon.app` if provided.
