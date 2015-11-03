@@ -45,7 +45,7 @@ SuperCollider is a sound synthesis server used by SysSon. The official website i
 
 #### OS X
 
-Follow the direct link to ["3.6.5 installer (old Cocoa IDE)](|http://sourceforge.net/projects/supercollider/files/Mac%20OS%20X/3.6/SuperCollider-3.6.5-OSX-universal-no-ide.dmg/download)
+Follow the direct link to ["3.6.5 installer (old Cocoa IDE)](http://sourceforge.net/projects/supercollider/files/Mac%20OS%20X/3.6/SuperCollider-3.6.5-OSX-universal-no-ide.dmg/download)
 
 #### Linux
 
