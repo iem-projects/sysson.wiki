@@ -2,10 +2,10 @@
 
 Welcome to the SysSon wiki. Here you find information on how to get started with the SysSon sonification software.
 
-[[Manual|Table of Contents]]
+[[User Manual|Table of Contents]]
 
-[[Installation]]
+[[Software Installation|Installation]]
 
-[[ClimateByEar]]
+[[Climate-By-Ear Workshop 2014|ClimateByEar]]
 
-[[ReleaseWorkshop]]
+[[Release Workshop 2015|ReleaseWorkshop]]
