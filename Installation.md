@@ -14,7 +14,7 @@ To verify if an appropriate Java is installed, open a shell/terminal (OS X: `/Ap
 
     java -version
 
-If the shell replies `java: command not found`, there is not existing Java version, proceed to the download instructions. OS X may detect that you try to run Java although it is not yet installed and offer you directly to proceed to the installation. If Java is installed, you will read something like the following:
+If the shell replies `java: command not found`, there is **no existing Java** version, proceed to the download instructions. OS X may detect that you try to run Java although it is not yet installed and offer you directly to proceed to the installation. If **Java is installed**, you will read something like the following:
 
     java version "1.8.0_66"
     Java(TM) SE Runtime Environment (build 1.8.0_66-b17)
