@@ -1,30 +1,49 @@
-## Installation
+# Installation
 
-The SysSon software is a cross-platform tool released under the GNU GPL v3+ open source license. Its installation is straight forward.
+This document describes how to install the SysSon software on a new computer. SysSon depends on a prior installation of Java and SuperCollider. This is explained in the section [Preconditions](#Preconditions). SysSon itself may then be either obtained as an already compiled [Binary](#Getting a Binary) (a simple process) or compiled from [Source Code](#Building from Source) (a more involved process). After the installation, you can learn how to [Run](#Running) the application.
 
-### Preconditions
+## Preconditions
 
-#### Java Development Kit (JDK)
+### Java Development Kit (JDK)
 
-SysSon is developed in the [Scala programming language](http://scala-lang.org/). Scala runs on the Java virtual machine, and you must ensure that you have Java 6 or higher installed (we run SysSon on OpenJDK 6 and 7 as well as Apple/Oracle JDK 6; it has not been thoroughly tested on Java 8, yet).
+SysSon requires alternatively a Java runtime (JRE) or a full Java development kit (JDK). The supported Java version is 6 or higher. We have tested SysSon with OpenJDK 6, Apple JDK 6, OpenJDK 7 and Oracle JDK 8.
 
-- on OS X, you should already have an appropriate Java installation
-- on Windows, you may need to [install Java](https://www.java.com/en/download/help/windows_manual_download.xml).
-- on Linux, you may need to install Java using your default package manager. For example, on Debian, a `sudo apt-get install openjdk-7-jdk` will do.
+#### Determining Existing Version
 
-You can verify the Java version by opening a shell/terminal and execute
+To verify if an appropriate Java is installed, open a shell/terminal (OS X: `/Applications/Utilities/Terminal.app`, Windows: `cmd.exe`) and execute:
 
     java -version
 
-(Note that Java 6 technically is Java 1.6, and Java 7 has a version identifier 1.7).
+If the shell replies `java: command not found`, there is not existing Java version, proceed to the download before. OS X may detect that you try to run Java although it is not yet installed and offer you directly to proceed to the installation. If Java is installed, you will read something like the following:
 
-#### SuperCollider
+    java version "1.8.0_66"
+    Java(TM) SE Runtime Environment (build 1.8.0_66-b17)
+    Java HotSpot(TM) 64-Bit Server VM (build 25.66-b17, mixed mode)
 
-For the real-time sound synthesis, ScalaCollider uses the SuperCollider server. See the [official website](http://supercollider.sf.net/) for download and installation instruction. We recommend SuperCollider 3.6.0 or newer.
+If you have trouble, you may want to consult this page: http://www.wikihow.com/Determine-Java-Version
+
+The installation process depends on your operating system. The easiest way is through the official [Oracle Java Download](https://www.java.com/en/download/) site that offers downloads for Linux, Windows and OS X. On Linux, you may want to choose OpenJDK instead which is open source. For example, on Debian, a `sudo apt-get install openjdk-8-jdk` will do. On older Debian versions, you may need to use `openjdk-7-jdk` instead.
+
+(Note that Java 6 technically is Java 1.6, Java 7 is 1.7, and Java 8 is 1.8).
+
+### SuperCollider
+
+SuperCollider is a sound synthesis server used by SysSon. The official website is https://supercollider.github.io/. Here you can find download and installation instruction.
+
+**IMPORTANT:** As of this writing, the latest released version is 3.6.6 which is **defect** as multi-channel file streaming does not work which SysSon relies on. If you have this version, please remove it! You must install version an older 3.6.x version.
+
+- OS X: Follow the direct link to "3.6.5 installer (old Cocoa IDE)"
+- Ubuntu: 1:3.6.3-0ubuntu1~oneiric1 
+
+**TODO --- CONTINUE HERE**
 
 __Note OS X Users:__ We have seen various problems with SuperCollider 3.6.6, especially on Snow Leopard (OS X 10.6). We highly recommend using 3.6.5 instead.
 
-### Building from Source
+## Getting a Binary
+
+We also provide a readily compiled binary for all platforms at the [GitHub Releases Page](https://github.com/iem-projects/sysson/releases/tag/v0.9.0). After downloading and un-zipping, you find the executable jar file `SysSon.jar`, a launcher script `SysSon.command` or an OS X application `SysSon.app`.
+
+## Building from Source
 
 Building SysSon from source is simple: just clone the repository and run the sbt build tool. It will download all necessary dependencies, including Scala itself.
 
@@ -62,11 +81,7 @@ On __OS X__, alternatively an application bundle can be created via
 
 (This requires that you have developer tools installed. If it doesn't work, fall back to the `assembly` task).
 
-### Getting a Binary
-
-We also provide a readily compiled binary for all platforms at the [GitHub Releases Page](https://github.com/iem-projects/sysson/releases/tag/v0.9.0). After downloading and un-zipping, you find the executable jar file `SysSon.jar`, a launcher script `SysSon.command` or an OS X application `SysSon.app`.
-
-### Running
+## Running
 
 From a shell, you can run the application like this:
 
