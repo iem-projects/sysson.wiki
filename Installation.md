@@ -1,6 +1,11 @@
 # Installation
 
-This document describes how to install the SysSon software on a new computer. SysSon depends on a prior installation of Java and SuperCollider. This is explained in the section [Preconditions](#preconditions). SysSon itself may then be either obtained as an already compiled [Binary](#getting-a-binary) (a simple process) or compiled from [Source Code](#building-from-source) (a more involved process). After the installation, you can learn how to [Run](#running) the application.
+This document describes how to install the SysSon software on a new computer. SysSon depends on a prior installation of Java and SuperCollider.
+
+- This is explained in the section [Preconditions](#preconditions).
+- SysSon itself may then be either obtained as an already compiled [Binary](#getting-a-binary) (a simple process)
+- or compiled from [Source Code](#building-from-source) (a more involved process).
+- After the installation, you can learn how to [Run](#running) the application.
 
 ## Preconditions
 
