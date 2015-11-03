@@ -30,18 +30,35 @@ The installation process depends on your operating system. The easiest way is th
 
 SuperCollider is a sound synthesis server used by SysSon. The official website is https://supercollider.github.io/. Here you can find download and installation instruction.
 
-**IMPORTANT:** As of this writing, the latest released version is 3.6.6 which is **defect** as multi-channel file streaming does not work which SysSon relies on. If you have this version, please remove it! You must install version an older 3.6.x version.
+**VERY IMPORTANT:** As of this writing, the latest released version is 3.6.6 which is **defect** as multi-channel file streaming does not work which SysSon relies on. If you have this version, please remove it! You must install version an older 3.6.x version. Pre-releases of the upcoming version 3.7 may be available, but these have not been tested with SysSon yet, so we cannot recommend their installation at this point.
 
-- OS X: Follow the direct link to "3.6.5 installer (old Cocoa IDE)"
-- Ubuntu: 1:3.6.3-0ubuntu1~oneiric1 
+#### OS X
 
-**TODO --- CONTINUE HERE**
+Follow the direct link to "3.6.5 installer (old Cocoa IDE)"
 
-__Note OS X Users:__ We have seen various problems with SuperCollider 3.6.6, especially on Snow Leopard (OS X 10.6). We highly recommend using 3.6.5 instead.
+#### Linux
+
+Ubuntu and Debian: Do not install the default package which as of this writing is the broken 3.6.6. You can list the available versions from the shell like this:
+
+    apt-cache showpkg supercollider
+
+For example, on Debian you may find `1:3.6.6~repack-2-1` and `1:3.6.3~repack-7`. Make sure you use 3.6.3 in this case. On Ubuntu the package is probably called `1:3.6.3-0ubuntu1~oneiric1`. Then to install the correct version:
+
+    sudo apt-get install supercollider=1:3.6.3~repack-7
+
+(or the appropriate version string for 3.6.5 or older on Ubuntu). If you prefer a graphical tool, here is tutorial for Ubuntu: http://www.howtogeek.com/117929/how-to-downgrade-packages-on-ubuntu/
+
+You may then also want to inhibit automatic updates of SuperCollider which would proceed to the broken 3.6.6:
+
+    sudo apt-mark hold supercollider
+
+#### Windows
+
+There is not direct link on the SuperCollider website. Please go directly to http://sourceforge.net/projects/supercollider/files/Windows/3.6/ and download version 3.6.5.
 
 ## Getting a Binary
 
-We also provide a readily compiled binary for all platforms at the [GitHub Releases Page](https://github.com/iem-projects/sysson/releases/tag/v0.9.0). After downloading and un-zipping, you find the executable jar file `SysSon.jar`, a launcher script `SysSon.command` or an OS X application `SysSon.app`.
+We provide a readily compiled binary for all platforms at the [GitHub Releases Page](https://github.com/iem-projects/sysson/releases/tag/v0.9.0). After downloading and un-zipping, you find the executable jar file `SysSon.jar`, a launcher script `SysSon.command` or an OS X application `SysSon.app`.
 
 ## Building from Source
 
