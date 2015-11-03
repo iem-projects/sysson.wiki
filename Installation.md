@@ -20,6 +20,8 @@ If the shell replies `java: command not found`, there is **no existing Java** ve
     Java(TM) SE Runtime Environment (build 1.8.0_66-b17)
     Java HotSpot(TM) 64-Bit Server VM (build 25.66-b17, mixed mode)
 
+In that case you are done and can proceed to the SuperCollider installation.
+
 If you have trouble, you may want to consult this page: http://www.wikihow.com/Determine-Java-Version
 
 The installation process depends on your operating system. The easiest way is through the official [Oracle Java Download](https://www.java.com/en/download/) site that offers downloads for Linux, Windows and OS X. On Linux, you may want to choose OpenJDK instead which is open source. For example, on Debian, a `sudo apt-get install openjdk-8-jdk` will do. On older Debian versions, you may need to use `openjdk-7-jdk` instead.
