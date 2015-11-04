@@ -48,12 +48,11 @@ Exit the program.
 
 ##Edit
 
-###Options
+###Options / Preferences
 
-Opens a window for setting preferences.
+Opens a window for [[setting preferences|Preferences]].
 
 ![](Icons/Start_Edit_Options.png)
-
 
 ##Actions
 
