@@ -45,25 +45,22 @@ SuperCollider is a sound synthesis server used by SysSon. The official website i
 
 #### OS X
 
-Follow the direct link to ["3.6.5 installer (old Cocoa IDE)"](http://sourceforge.net/projects/supercollider/files/Mac%20OS%20X/3.6/SuperCollider-3.6.5-OSX-universal-no-ide.dmg/download)
+Follow the direct link to the [3.6.5 installer](http://sourceforge.net/projects/supercollider/files/Mac%20OS%20X/3.6/SuperCollider-3.6.5-OSX-universal-no-ide.dmg/download) (unlike the description, this does come with the new IDE).
 
 #### Linux
 
-Ubuntu and Debian: Do not install the default package which as of this writing is the broken 3.6.6. You can list the available versions from the shell like this:
+Ubuntu and Debian: Do not install the default package which as of this writing is the broken 3.6.6. Instead you must find the older package version `3.6.3~repack-7` for Debian or `1:3.6.3-0ubuntu1~oneiric1` for Ubuntu.
 
-    apt-cache showpkg supercollider
-
-For example, on Debian you may find `1:3.6.6~repack-2-1` and `1:3.6.3~repack-7`. Make sure you use 3.6.3 in this case. On Ubuntu the package is probably called `1:3.6.3-0ubuntu1~oneiric1`. Then to install the correct version:
-
-    sudo apt-get install supercollider=1:3.6.3~repack-7
-
-(or the appropriate version string for 3.6.5 or older on Ubuntu). If you prefer a graphical tool, here is a tutorial for Ubuntu: http://www.howtogeek.com/117929/how-to-downgrade-packages-on-ubuntu/
+- Ubuntu: Here is graphical tutorial on installing old package versions for Ubuntu: http://www.howtogeek.com/117929/how-to-downgrade-packages-on-ubuntu/
+- Debian: You can find the old packages here: http://snapshot.debian.org/package/supercollider/1%3A3.6.3~repack-7/ - note that you must also install the dependencies this way (`libscsynth1, `supercollider-common`, `supercollider-server`, etc.), using `sudo dpkg -i <downloaded-deb-file>`.
 
 You may then also want to inhibit automatic updates of SuperCollider which would proceed to the broken 3.6.6:
 
     sudo apt-mark hold supercollider
 
 If you want to build SuperCollider from source, we have compiled the required steps to build 3.6.5 on Debian here: https://gist.github.com/Sciss/0567b4236a1a9450265b
+
+__Jack:__ We recommend that you also install `qjacktl` as a front-end to the Jack audio server. Here you can easily set up a patchbay so that SysSon's sound output is automatically connected to the desired sound-card channels.
 
 #### Windows
 
@@ -73,7 +70,10 @@ There is no direct link on the SuperCollider website. Please go instead to http:
 
 [[Icons/sysson_128px.png|width=64px]]
 
-Readily compiled SysSon binaries for all platforms are available at the [GitHub Releases Page](https://github.com/iem-projects/sysson/releases/latest). After downloading and un-zipping, you find the executable jar file `SysSon.jar`, a launcher script `SysSon.command` or an OS X application `SysSon.app`. **TO-DO** THIS NEED UPDATE.
+Readily compiled SysSon binaries for all platforms are available at the [GitHub Releases Page](https://github.com/iem-projects/sysson/releases/latest).
+
+- For all platforms, use the `-universal.zip` download. Unpack it in a convenient location. Linux and Mac must use the script `bin/sysson` to start, Windows must use the script `bin/sysson.bat` to start.
+- For Debian, we also provide a separate `.deb` download. This is preferable as it gives you a Desktop icon, puts `sysson` into your default execution path and allows you to easily remove the package later.
 
 ## Building from Source
 
@@ -109,24 +109,6 @@ When sbt successfully finishes, you have a self-contained executable jar file `S
 
 ## Running
 
-**TO-DO** THIS NEEDS UPDATE.
+With the universal download, simply run the `bin/sysson` script (Linux, Mac) or the `bin/sysson.exe` script (Windows). If you have installed the Debian package, simply look for `sysson` in your desktop environment and place it in the favourites.
 
-From a shell, you can run the application like this:
-
-    java -Xmx1024m -jar SysSon.jar
-
-These settings are fine for Java 7. If your system defaults __Java 6__ (mostly OS X), you __must increase the memory settings__. The following is probably an overkill but has proven to work flawlessly:
-
-    java -Xms2048m -Xmx2048m -XX:PermSize=256m -XX:MaxPermSize=512m -server -jar SysSon.jar
-
-Starting from a desktop depends on the platform:
-
-__On Linux__, have a look at `SysSon.desktop` for a clickable dock icon. For standard desktop managers such as GNOME or KDE, you can simply copy that file:
-
-    cp SysSon.desktop ~/.local/share/applications/
-
-...and then edit it using your favourite editor, such as vim:
-
-    vi ~/.local/share/applications/SysSon.desktop
-
-Adjust the paths in the lines starting with `Exec` and `Icon` to reflect the actual installation location on your computer. You should then be able to add SysSon to your desktop manager's dock.
+Once the application has come up with the main window, if this is first time, take a moment to look at the preferences (menu item). Especially on Mac and Windows, you will have probably have to define the location of the SuperCollider server program (`scsynth` or `scsynth.exe`) before you can boot it.
