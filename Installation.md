@@ -111,4 +111,4 @@ When sbt successfully finishes, you have a self-contained executable jar file `S
 
 With the universal download, simply run the `bin/sysson` script (Linux, Mac) or the `bin/sysson.exe` script (Windows). If you have installed the Debian package, simply look for `sysson` in your desktop environment and place it in the favourites.
 
-Once the application has come up with the main window, if this is first time, take a moment to look at the preferences (menu item). Especially on Mac and Windows, you will have probably have to define the location of the SuperCollider server program (`scsynth` or `scsynth.exe`) before you can boot it.
+Once the application has come up with the main window, if this is first time, take a moment to [[look at the preferences|Preferences]] (menu item). Especially on Mac and Windows, you will have probably have to define the location of the SuperCollider server program (`scsynth` or `scsynth.exe`) before you can boot it.
