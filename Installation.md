@@ -52,7 +52,7 @@ Follow the direct link to the [3.6.5 installer](http://sourceforge.net/projects/
 Ubuntu and Debian: Do not install the default package which as of this writing is the broken 3.6.6. Instead you must find the older package version `3.6.3~repack-7` for Debian or `1:3.6.3-0ubuntu1~oneiric1` for Ubuntu.
 
 - Ubuntu: Here is graphical tutorial on installing old package versions for Ubuntu: http://www.howtogeek.com/117929/how-to-downgrade-packages-on-ubuntu/
-- Debian: You can find the old packages here: http://snapshot.debian.org/package/supercollider/1%3A3.6.3~repack-7/ - note that you must also install the dependencies this way (`libscsynth1, `supercollider-common`, `supercollider-server`, etc.), using `sudo dpkg -i <downloaded-deb-file>`.
+- Debian: You can find the old packages here: http://snapshot.debian.org/package/supercollider/1%3A3.6.3~repack-7/ - note that you must also install the dependencies this way (`libscsynth1`, `supercollider-common`, `supercollider-server`, etc.), using `sudo dpkg -i <downloaded-deb-file>`.
 
 You may then also want to inhibit automatic updates of SuperCollider which would proceed to the broken 3.6.6:
 
