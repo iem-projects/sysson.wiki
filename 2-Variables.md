@@ -5,12 +5,12 @@
 ## Patch
 
 ```scala
-// Version: 24-Nov-15
+// Version: 24-Nov-15_2
+
 // allow to use this both for
 // matrix data and single scalar input
 // (for testing)
-
-val MATRIX = false
+val MATRIX = true
 
 case class Par(pr: GE, ta: GE, lonVals: GE, lonAxis: GE, latVals: GE)
 
@@ -84,10 +84,7 @@ val minHiTa = thrTa
 val maxHiTa = maxTa
 
 val boostPr = UserValue("pr boost" , 1.0).kr * 128 // 64
-val boostTa = UserValue("tas boost", 1.0).kr  * 36 // 24
-
-// boostPr.poll(1, "pr boost")
-// boostTa.poll(1, "tas boost")
+val boostTa = UserValue("tas boost", 1.0).kr  * 18 // 36 // 24
 
 val prHi    = prLin > minHiPr
 val prLo    = prLin < maxLoPr
@@ -202,7 +199,6 @@ val sumFilter: GE = {
   val hpf    = HPF.ar(gate1, 3000)
   val gate2  = LinXFade2.ar(hpf, gate1, pan = Lag.kr(prGate * 2 - 1, 0.2))
   val lpf    = LPF.ar(gate2, 3000 /* 1000 */)
-  // val lpfPan = Lag.kr(taGate * 2 - 1, 0.2)
   val lpfPan = Lag.kr((1 - prLo) * 2 - 1, 0.2)
   val res    = LinXFade2.ar(lpf, gate2, pan = lpfPan)
   res
@@ -224,15 +220,16 @@ val panIn: GE = {
   val n0    = 0.0001
   val n1    = 0.001
   val n     = taLoNorm.linexp(0, 1, n0, n1) - n0
-  // n.ampdb.poll(1, "n")
   
   val noise = PinkNoise.ar(n)
   val time  = Select.ar(taHi, Seq(t1, t2))
   val decay = (taLoNorm.linexp /* lin */(0, 1, d0, d1) +
                taHiNorm.linexp(0, 1, d0, d2)) * taGate
-  // decay.poll(1, "decay")
   
-  CombN.ar(in, maxDelayTime = tm, delayTime = noise + time, decayTime = decay)
+  val gain = taLoNorm + 1
+  
+  CombN.ar(in, maxDelayTime = tm, delayTime = noise + time, 
+    decayTime = decay) * gain
 }
 
 // ---- pan ----
@@ -246,8 +243,13 @@ if (false) {
   NumChannels(lonVals).poll(0, "lon-size")
 }
 
-// XXX TODO --- wrong for minLon = maxLon
-val panPos:GE = if (MATRIX) lonAxis.linlin(minLon, maxLon, -1, 1) else 0.0
+val isMono = (maxLon - minLon).signum
+val panPos:GE = if (!MATRIX) 0.0 else {
+  val scale = lonAxis.linlin(minLon, maxLon, -1, 1)
+  // if isMono, scale is NaN!
+  Select.ar(isMono, Seq[GE](0.0, scale))
+}
+  
 val pan     = Pan2.ar(panIn, panPos)
 val panL    = pan \ 0
 val panR    = pan \ 1
@@ -270,8 +272,6 @@ def dryLvl(lo: GE, hi: GE): GE = {
 }
 
 def mkVerbChan(chanIn: GE, post: Boolean = false): GE = {
-//   val el = earlyLvl(taLoNorm, taHiNorm)
-//   val tl = tailLvl (taLoNorm, taHiNorm)
   val el = earlyLvl(prLoNorm, prHiNorm)
   val tl = tailLvl (prLoNorm, prHiNorm)
   val dl = dryLvl  (prLoNorm, prHiNorm)
@@ -314,7 +314,6 @@ def mkVerbChan(chanIn: GE, post: Boolean = false): GE = {
 
 val verbL   = mkVerbChan(panL, post = false)
 val verbR   = mkVerbChan(panR)
-// val verb0   = Seq(verbL, verbR): GE
 val verb0   = Seq(verbL \ 0, verbR \ 1): GE
 val verb    = verb0.tanh
 
@@ -328,7 +327,7 @@ if (MATRIX) {
 }
 
 val sig     = verb / numData.sqrt
-val amp     = -6 /* UserValue("amp [dB]", -12).kr */.dbamp
+val amp     = -6.0.dbamp
 
-output := sig /* Mix(sig) */ * amp
+output := sig * amp
 ```
