@@ -1,8 +1,10 @@
+# Release Workshop - 'Pitch Layers' Sonification
+
 ## Description
 
 ## Data Sets
 
-[data/test.zip]
+[test.zip](data/test.zip)
 
 ## Patch
 
