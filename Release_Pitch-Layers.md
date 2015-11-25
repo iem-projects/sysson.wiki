@@ -18,6 +18,10 @@ a matrix input, a user value number box is provided to enter the data value, a
 virtual layer position and the minimum and maximum layer values across which the
 pitch range is spread.
 
+- Values per tick: For example with a time resolution of 1 sample per month,
+  a value of `12` gives tick markers every year. If the time resolution is 1 sample per day,
+  a value of [`365.2422`](http://pumas.jpl.nasa.gov/examples/index.php?id=46) gives year markers.
+
 ## Data Sets
 
 The sonification has been developed using this data-set:
@@ -39,7 +43,7 @@ It is also possible to use other anomaly data.
 ## Patch
 
 ```scala
-// Version: 25-Nov-15_4
+// Version: 25-Nov-15_5
 
 // if `false`, exchange matrix data for single scalar input
 val MATRIX  = true
@@ -50,18 +54,19 @@ val PAN     = true
 case class Par(vp: GE, ok: GE, timeP: GE, layAxis: GE, 
                layLo: GE, layHi: GE, panPos: GE)
 
-lazy val tempo          = UserValue("speed [1/s]", 1).kr
-lazy val sideThresh     = UserValue("threshold in var", 0.0).kr
-lazy val maxValue       = UserValue("max in var", 4.0).kr
-lazy val pitchRange     = UserValue("pitch-range [semi-tones]", 12).kr
-lazy val valuesPerTick  = UserValue("values per tick", 12).kr
-lazy val tickAmp        = UserValue("tick amplitude [0...1]", 0.1).kr
+lazy val tempo          = UserValue("Speed [1/s]", 1).kr
+lazy val sideThresh     = UserValue("Threshold in var", 0.0).kr
+lazy val maxValue       = UserValue("Max in var", 4.0).kr
+lazy val pitchRange     = UserValue("Pitch-range [semi-tones]", 12).kr
+lazy val layMode        = UserValue("Layer mode [0=lin,1=exp]", 1).kr
+lazy val valuesPerTick  = UserValue("Values per tick", 12).kr
+lazy val tickAmp        = UserValue("Tick amplitude [0...1]", 0.1).kr
 
 // force lazy
 def userValues() = Seq(tempo, sideThresh, maxValue, pitchRange,
-                       valuesPerTick, tickAmp)
+                       layMode, valuesPerTick, tickAmp)
 
-val trig = Impulse.ar(tempo)  // time-synchronous trigger
+lazy val trig = Impulse.ar(tempo)  // time-synchronous trigger
 
 val par: Par = if (MATRIX) {
   userValues()
@@ -100,11 +105,12 @@ val par: Par = if (MATRIX) {
 
 } else {
   val vp      = K2A.ar(UserValue("var"       ,     0.0).kr)
-  val layAxis = K2A.ar(UserValue("layer"     ,  5000.0).kr)
+  val layAxis0= K2A.ar(UserValue("layer"     ,  5000.0).kr)
   val layLo   = K2A.ar(UserValue("layer-low" ,  1000.0).kr)
   val layHi   = K2A.ar(UserValue("layer-high", 10000.0).kr)
   userValues() // _after_ the manual variable fields
-  
+ 
+  val layAxis = layAxis0.clip(layLo, layHi) 
   val timeP = Stepper.ar(trig = trig, lo = 0, hi = 1000000000, step = 1)
   
   Par(vp = vp, ok = 1, timeP = timeP, layAxis = layAxis, 
@@ -113,7 +119,9 @@ val par: Par = if (MATRIX) {
 
 import par._
 
-val tick    = (timeP % valuesPerTick) sig_== 0
+// val tick    = (timeP % valuesPerTick) sig_== 0
+val tick    = HPZ1.ar(timeP % valuesPerTick) < 0
+timeP.poll(1, "time")
 
 val anom    = vp  // data is assumed to be anomaly already
 
@@ -123,13 +131,14 @@ val anom    = vp  // data is assumed to be anomaly already
 //      100 hPa lowest  pitch
 // values are roughly logarithmically spaced
 
-val side        = anom < sideThresh  // too low = 1, too high = 0
+val side        = anom > sideThresh  // too low = 0, too high = 1
 val octave      = side * 2
 
-val layLo1      = layLo.max(1.0e-7)
-val layHi1      = layHi.max(layLo1 * 1.0001)
-val pitchClass  = layAxis.max(1.0e-7).explin(layLo1, layHi1, pitchRange, 0)
-  .roundTo(1)
+val pcExp       = layAxis.explin(layLo, layHi, pitchRange, 0)
+val pcLin       = layAxis.linlin(layLo, layHi, pitchRange, 0)
+val pcSel       = Select.ar(layMode, Seq(pcLin, pcExp)).roundTo(1)
+val pcOk        = CheckBadValues.ar(pcSel, post = 0) sig_== 0
+val pitchClass  = Gate.ar(pcSel, pcOk) 
 
 val pitch       = octave * 12 + 60 + pitchClass
 
@@ -145,7 +154,7 @@ val freq        = pitch.clip(12, 135).midicps
 val ampCorr     = AmpCompA.ar(freq)
 val amp         = (anom / maxValue).abs.min(1.0) * ampCorr
 
-val gain        = -6.0.dbamp / NumChannels(vp).sqrt
+val gain        = -3.0.dbamp / NumChannels(vp).sqrt
 
 val osc         = Pan2.ar(SinOsc.ar(freq), panPos) * amp
 val fill        = WhiteNoise.ar(0.1)
