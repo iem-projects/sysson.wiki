@@ -2,6 +2,6 @@ In this training workshop, we introduce the functionality of the new SysSon vers
 
 ## Patches
 
-- [[1D-Audification]]
-- [[2 Variables]]
-- [[Pitch Layers]]
+- [[1D-Audification|Release_1D-Audification]]
+- [[2 Variables|Release_2-Variables]]
+- [[Pitch Layers|Release_Pitch-Layers]]
