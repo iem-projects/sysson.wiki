@@ -9,6 +9,29 @@ This sonification targets anomaly data with at least two dimensions:
 - the `time`  dimension is used to unroll the data in time during playback
 - the `layer` dimension is used to assign pitches to the data
 
+The variable is considered symmetrical around a threshold, for
+example zero for anomaly data. The variable's magnitude is used to
+define the amplitude (volume) of each sound component. Sound components
+are sine oscillators whose frequency depends on the signum of the
+variable and the layer.
+
+- if the data is above the threshold, the frequencies are two octaves
+  above the data that falls below the threshold.
+- within these two frequency offsets, the layer axis is mapped
+  to a defined pitch-range (by default one octave) and forced onto 
+  a semi-tone grid, where the highest layer is assigned the lowest
+  pitch and the lowest layer is assigned the highest pitch. This is
+  so that if pressure-levels are used for the layer dimension,
+  low altitudes correspond to low pitches and high altitudes correspond
+  to high pitches.
+  
+In particular, the quasi-biannual-oscillation can be made audible,
+appearing as downward glissandi in alternating registers.
+
+Missing values (NaN) in the data are heard as a low volume white noise.
+
+### Variants
+
 For three dimensional data, the variant `-pan` may be used. This allows to assign the 
 third dimension to a stereo panorama position. The input data will be automatically
 spread from left (minimum in the pan-dimension) to right (maximum in the pan-dimension).
@@ -18,9 +41,30 @@ a matrix input, a user value number box is provided to enter the data value, a
 virtual layer position and the minimum and maximum layer values across which the
 pitch range is spread.
 
+### Controls
+
+- Speed (1/s): tempo for advancing in time. Data is linearly interpolated in time.
+- Threshold in var: The magnitude in the data that separates the high and the low
+  register. For anomaly data this would typically be zero.
+- Max in var: the magnitude corresponding to the highest pitch within each range.
+  For example, if data is temperature anomaly, one may except a maximum magnitude of 
+  (plus/minus) 14 degrees celsius. In order to hear stronger sounds, one may choose
+  a lower maximum such as 4 degrees celsius, so any anomaly exceeding plus/minus
+  4 degrees corresponds to the loudest sound component.
+- Pitch range (semi-tones): The number of semitones between the highest and lowest
+  layer of the data. 12 semitones means the layers occupy the space of one octave.
+- Layer mode (0=lin,1=exp): This specifies whether the layer dimension is
+  exponentially spread (use value 1), as is the case for pressure-levels in Pa, 
+  or linearly (use value 0). It affects the mapping to the pitch scale.
+  
+Furthermore, a short noise burst is played to indicate the tempo of the data. Typically
+this would be adjusted to sound at the beginning of each new year. 
+
 - Values per tick: For example with a time resolution of 1 sample per month,
   a value of `12` gives tick markers every year. If the time resolution is 1 sample per day,
   a value of [`365.2422`](http://pumas.jpl.nasa.gov/examples/index.php?id=46) gives year markers.
+- Tick ampliude (0...1): This controls the volume of the tick burst from silent (0) to
+  maximally loud (1)
 
 ## Data Sets
 
@@ -35,10 +79,6 @@ One would thus normally index the latitude dimension and slice the pressure-leve
 dimensions accordingly.
 
 It is also possible to use other anomaly data.
-
-## Downloads
-
-[QBO_Tests.mllt.zip](data/QBO_Tests.mllt.zip)
 
 ## Patch
 
