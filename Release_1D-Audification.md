@@ -1,3 +1,0 @@
-- TODO: description
-- [Source code of sound model](https://gist.github.com/Sciss/ae5e3ae549490044b573)
-- TODO: example data set
