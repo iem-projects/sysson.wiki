@@ -96,14 +96,7 @@ Pull a rectangle from left to right or adjust the sliders accordingly to **zoom 
 
 ![](Icons/Plot_zoom-in.png)
 
-The `Palette` contains a drop-down list with different colourschemes. This allows you to manipulate the plot according to your needs. The default setting is *Panoply*.
+The `Palette` contains a drop-down list with different [[color schemes|Tutorial_color-palettes]]. This allows you to manipulate the plot according to your needs. The default setting is *Panoply*.
 
 ![](Icons/Plot_scheme.png)
-
-
-
-
-
-
-
 
