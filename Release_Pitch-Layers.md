@@ -4,14 +4,42 @@ Template of the [[Release Workshop|ReleaseWorkshop]].
 
 ## Description
 
+This sonification targets anomaly data with at least two dimensions:
+
+- the `time`  dimension is used to unroll the data in time during playback
+- the `layer` dimension is used to assign pitches to the data
+
+For three dimensional data, the variant `-pan` may be used. This allows to assign the 
+third dimension to a stereo panorama position. The input data will be automatically
+spread from left (minimum in the pan-dimension) to right (maximum in the pan-dimension).
+
+To better understand the sound model, the variant `-calib` is provided. Instead of
+a matrix input, a user value number box is provided to enter the data value, a
+virtual layer position and the minimum and maximum layer values across which the
+pitch range is spread.
+
 ## Data Sets
 
-[test.zip](data/test.zip)
+The sonification has been developed using this data-set:
+
+- `RO-MultiSatelliteClimatologies-SEremoved_plevData_months_012002-122010_anomalies.nc`
+
+We use the `temp_anom` variable for temperature anomalies which demonstrates
+the quasi-biannual-oscillation (QBO) phenomenon. This occurs in the `plev` range
+from 10 hPa to 100 hPa around equatorial latitudes (e.g. +- 5 degrees north/south).
+One would thus normally index the latitude dimension and slice the pressure-levels
+dimensions accordingly.
+
+It is also possible to use other anomaly data.
+
+## Downloads
+
+[QBO_Tests.mllt.zip](data/QBO_Tests.mllt.zip)
 
 ## Patch
 
 ```scala
-// Version: 25-Nov-15_3
+// Version: 25-Nov-15_4
 
 // if `false`, exchange matrix data for single scalar input
 val MATRIX  = true
@@ -63,8 +91,6 @@ val par: Par = if (MATRIX) {
     val panAxis = vp0.axis(dimPan).values
     val hasPan  = (panHi - panLo).signum
     val panScale= panAxis.linlin(panLo, panHi, -1, 1)
-    // panScale.poll(0, "pan-scale")
-    // hasPan  .poll(0, "has-pan")
     // if !hasPan, scale is NaN!
     Select.ar(hasPan, Seq[GE](0.0, panScale))
   }
@@ -79,7 +105,7 @@ val par: Par = if (MATRIX) {
   val layHi   = K2A.ar(UserValue("layer-high", 10000.0).kr)
   userValues() // _after_ the manual variable fields
   
-  val timeP   = Stepper.ar(trig = trig, lo = 0, hi = inf, step = 1)
+  val timeP = Stepper.ar(trig = trig, lo = 0, hi = 1000000000, step = 1)
   
   Par(vp = vp, ok = 1, timeP = timeP, layAxis = layAxis, 
       layLo = layLo, layHi = layHi, panPos = 0.0)
