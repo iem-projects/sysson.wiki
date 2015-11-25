@@ -11,38 +11,81 @@ Template of the [[Release Workshop|ReleaseWorkshop]].
 ## Patch
 
 ```scala
-// Version: 25-Nov-15_2
+// Version: 25-Nov-15_3
 
-// allow to use this both for
-// matrix data and single scalar input
-// (for testing)
-val MATRIX = true
+// if `false`, exchange matrix data for single scalar input
+val MATRIX  = true
 
-case class Par(vp: GE, ok: GE)
+// if `true`, request a dimension for panorama
+val PAN     = true
 
-val v       = Var("var")
-val dimLay  = Dim(v, "layer")
-val dimTime = Dim(v, "time" )
-val dimPan  = Dim(v, "pan"  )
+case class Par(vp: GE, ok: GE, timeP: GE, layAxis: GE, 
+               layLo: GE, layHi: GE, panPos: GE)
 
-val tempo           = UserValue("speed [1/s]", 1).kr
-val sideThresh      = UserValue("threshold in var", 0.0).kr
-val maxValue        = UserValue("max in var", 4.0).kr
-val pitchRange      = UserValue("pitch-range [semi-tones]", 12).kr
-val valuesPerTick   = UserValue("values per tick", 12).kr
-val tickAmp         = UserValue("tick amplitude [0...1]", 0.1).kr
+lazy val tempo          = UserValue("speed [1/s]", 1).kr
+lazy val sideThresh     = UserValue("threshold in var", 0.0).kr
+lazy val maxValue       = UserValue("max in var", 4.0).kr
+lazy val pitchRange     = UserValue("pitch-range [semi-tones]", 12).kr
+lazy val valuesPerTick  = UserValue("values per tick", 12).kr
+lazy val tickAmp        = UserValue("tick amplitude [0...1]", 0.1).kr
 
-val timeP   = dimTime.play(tempo)
-val vp0     = v.play(timeP, maxNumChannels = 100, interp = 2)
-val ok      = CheckBadValues.ar(vp0, post = 0) sig_== 0
-val vp      = Gate.ar(vp0, ok)
+// force lazy
+def userValues() = Seq(tempo, sideThresh, maxValue, pitchRange,
+                       valuesPerTick, tickAmp)
 
-Elapsed := timeP
+val trig = Impulse.ar(tempo)  // time-synchronous trigger
 
-val layVals   = dimLay.values
-val layAxis   = vp0.axis(dimLay).values
+val par: Par = if (MATRIX) {
+  userValues()
+  
+  val v       = Var("var")
+  val dimLay  = Dim(v, "layer")
+  val dimTime = Dim(v, "time" )
+    
+  val timeP   = dimTime.play(tempo)
+  val vp0     = v.play(timeP, maxNumChannels = 100, interp = 2)
+  val ok      = CheckBadValues.ar(vp0, post = 0) sig_== 0
+  val vp      = Gate.ar(vp0, ok)
+  
+  Elapsed := timeP
+  
+  val layVals   = dimLay.values
+  val layAxis   = vp0.axis(dimLay).values
+  
+  val layLo     = Reduce.min(layVals)
+  val layHi     = Reduce.max(layVals)
 
-// val latVals  = vp.axis(dimLat ).values
+  val panPos:GE = if (!PAN) 0.0 else {
+    val dimPan  = Dim(v, "pan")
+    val panVals = dimPan.values
+    val panLo   = Reduce.min(panVals)
+    val panHi   = Reduce.max(panVals)
+    val panAxis = vp0.axis(dimPan).values
+    val hasPan  = (panHi - panLo).signum
+    val panScale= panAxis.linlin(panLo, panHi, -1, 1)
+    // panScale.poll(0, "pan-scale")
+    // hasPan  .poll(0, "has-pan")
+    // if !hasPan, scale is NaN!
+    Select.ar(hasPan, Seq[GE](0.0, panScale))
+  }
+  
+  Par(vp = vp, ok = ok, timeP = timeP, layAxis = layAxis, 
+      layLo = layLo, layHi = layHi, panPos = panPos)
+
+} else {
+  val vp      = K2A.ar(UserValue("var"       ,     0.0).kr)
+  val layAxis = K2A.ar(UserValue("layer"     ,  5000.0).kr)
+  val layLo   = K2A.ar(UserValue("layer-low" ,  1000.0).kr)
+  val layHi   = K2A.ar(UserValue("layer-high", 10000.0).kr)
+  userValues() // _after_ the manual variable fields
+  
+  val timeP   = Stepper.ar(trig = trig, lo = 0, hi = inf, step = 1)
+  
+  Par(vp = vp, ok = 1, timeP = timeP, layAxis = layAxis, 
+      layLo = layLo, layHi = layHi, panPos = 0.0)
+}
+
+import par._
 
 val tick    = (timeP % valuesPerTick) sig_== 0
 
@@ -57,9 +100,9 @@ val anom    = vp  // data is assumed to be anomaly already
 val side        = anom < sideThresh  // too low = 1, too high = 0
 val octave      = side * 2
 
-val layerLo     = Reduce.min(layVals)
-val layerHi     = Reduce.max(layVals)
-val pitchClass  = layAxis.max(1.0e-7).explin(layerLo, layerHi, pitchRange, 0)
+val layLo1      = layLo.max(1.0e-7)
+val layHi1      = layHi.max(layLo1 * 1.0001)
+val pitchClass  = layAxis.max(1.0e-7).explin(layLo1, layHi1, pitchRange, 0)
   .roundTo(1)
 
 val pitch       = octave * 12 + 60 + pitchClass
@@ -68,7 +111,6 @@ val pitch       = octave * 12 + 60 + pitchClass
 val PRINT = false
 
 if (PRINT) {
-  val trig = Impulse.ar(tempo)  // time-synchronous trigger
   anom .poll(trig, "anom")
   pitch.poll(trig, "pch ")
 }
@@ -79,14 +121,14 @@ val amp         = (anom / maxValue).abs.min(1.0) * ampCorr
 
 val gain        = -6.0.dbamp / NumChannels(vp).sqrt
 
-val osc         = SinOsc.ar(freq) * amp
+val osc         = Pan2.ar(SinOsc.ar(freq), panPos) * amp
 val fill        = WhiteNoise.ar(0.1)
 val sig         = (Mix(osc) * ok + fill * (1 - ok)) * gain
 
 val tickTrig    = Trig1.ar(tick, dur = SampleDur.ir)
 val tickSig     = Decay.ar(tickTrig, 0.1).min(1) * WhiteNoise.ar(tickAmp)
 
-val outSig      = sig + tickSig
+val outSig      = sig + Pan2.ar(tickSig)
 
-output := Pan2.ar(outSig)  // TODO: decide panorama / stereo image
+output := outSig
 ```
