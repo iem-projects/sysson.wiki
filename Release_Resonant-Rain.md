@@ -1,61 +1,92 @@
+# 'Resonant Rain' Sonification
+
+Template of the [[Release Workshop|ReleaseWorkshop]].
+
 ## Description
 
+This sonification model produces an overall sound texture based on two different but synchronised
+(time wise) variables. It was created for data centred around zero, i.e. anomaly data. The sound
+is that of a rain with resonant frequencies, whereby one variable controls the rain texture and
+the other controls the type of resonances.
+
+### Controls
+
+- Speed (1/s): number of data points (samples) played per second. Due to the granular and reverberant
+  nature of the sound model, this should probably not be larger than 6 to be able to distinguish the
+  data points
+- Rain thresh: the symmetric threshold (plus/minus) beyond with anomalies for the rain texture
+  are taken into consideration
+- Reso thresh: the symmetric threshold (plus/minus) beyond with anomalies for the resonance texture
+  are taken into consideration
+- Rain boost: a factor applied in the normalisation process of the rain variable. Default value is 1.
+  Larger values emphasise the extremes of the rain texture.
+- Reso boost: a factor applied in the normalisation process of the rain variable. Default value is 1. 
+  Larger values emphasise the extremes of the resonance texture, i.e. produce stronger resonances
+  even with less pronounced anomalies.
+
 ## Data Sets
+
+Anomaly data sets such as `pr_fut_anom.nc`, `pr_tas_anom.nc`.
 
 ## Patch
 
 ```scala
-// Version: 24-Nov-15_2
+// Version: 24-Nov-15_5
 
 // allow to use this both for
 // matrix data and single scalar input
 // (for testing)
 val MATRIX = true
 
-case class Par(pr: GE, ta: GE, lonVals: GE, lonAxis: GE, latVals: GE)
+case class Par(pr: GE, ta: GE, lonVals: GE, lonAxis: GE /* , latVals: GE */)
 
 // ---- user controls ----
 
-val speed   = if (MATRIX) UserValue("speed [1/s]", 1).kr else DC.kr(1)
-val thrPr   = UserValue("thresh-pr" , 1e-5).kr // .atan
-val thrTa   = UserValue("thresh-tas", 0.15).kr // .atan
+val speed   = if (MATRIX) UserValue("Speed [1/s]", 1).kr else DC.kr(1)
+val thrPr   = UserValue("Rain thresh" , 1e-5).kr // .atan
+val thrTa   = UserValue("Reso thresh", 0.15).kr // .atan
 
 // ---- input data ----
   
 val par: Par = if (MATRIX) {
 
-  val vPr     = Var("pr")
-  val vTa     = Var("tas")
+  val vPr     = Var("rain")
+  val vTa     = Var("reso")
   
   val dPr     = Dim(vPr, "time")
   val dTa     = Dim(vTa, "time")
   
-  val dimLat  = Dim(vPr, "lat")
-  val dimLon  = Dim(vPr, "lon")
+  // val dimLat  = Dim(vPr, "lat")
+  val dimLon  = Dim(vPr, "pan")
   
   val tPr     = dPr.play(speed)
   val tTa     = dTa.play(speed)
   
   Elapsed := tPr
   
-  val pr      = vPr.play(tPr, maxNumChannels = 100)
-  val ta      = vTa.play(tTa, maxNumChannels = 100)
+  val pr0     = vPr.play(tPr, maxNumChannels = 100)
+  val ta0     = vTa.play(tTa, maxNumChannels = 100)
   val lonVals = dimLon.values
-  val lonAxis = pr.axis(dimLon).values(maxSize = 100)
-  val latVals = dimLat.values
+  val lonAxis = pr0.axis(dimLon).values(maxSize = 100)
+  // val latVals = dimLat.values
   
-  Par(pr = pr, ta = ta, lonVals = lonVals, lonAxis = lonAxis, 
-      latVals = latVals)
+  val prOk    = CheckBadValues.ar(pr0, post = 0) sig_== 0
+  val taOk    = CheckBadValues.ar(ta0, post = 0) sig_== 0
+  val pr      = Gate.ar(pr0, prOk)
+  val ta      = Gate.ar(ta0, taOk)
+  
+  Par(pr = pr, ta = ta, lonVals = lonVals, 
+      lonAxis = lonAxis /*, latVals = latVals */)
 } else {
  
-  val pr      = K2A.ar(UserValue("pr anom" , 0.0).kr)
-  val ta      = K2A.ar(UserValue("tas anom", 0.0).kr)
+  val pr      = K2A.ar(UserValue("Rain anom", 0.0).kr)
+  val ta      = K2A.ar(UserValue("Reso anom", 0.0).kr)
   val lonVals = DC.ar(0)
-  val latVals = DC.ar(0)
+  // val latVals = DC.ar(0)
   val lonAxis = DC.ar(0)
   
-  Par(pr = pr, ta = ta, lonVals = lonVals, lonAxis = lonAxis, 
-      latVals = latVals)
+  Par(pr = pr, ta = ta, lonVals = lonVals, 
+      lonAxis = lonAxis /* , latVals = latVals */)
 }
 
 import par._
@@ -83,8 +114,8 @@ val maxLoTa = -thrTa
 val minHiTa = thrTa
 val maxHiTa = maxTa
 
-val boostPr = UserValue("pr boost" , 1.0).kr * 128 // 64
-val boostTa = UserValue("tas boost", 1.0).kr  * 18 // 36 // 24
+val boostPr = UserValue("Rain boost", 1.0).kr * 128 // 64
+val boostTa = UserValue("Reso boost", 1.0).kr  * 18 // 36 // 24
 
 val prHi    = prLin > minHiPr
 val prLo    = prLin < maxLoPr
@@ -208,14 +239,14 @@ val sumFilter: GE = {
 
 val panIn: GE = {
   val in = sumFilter
-  val f1    =  50.0
+  val f1    = 100.0
   val f2    = 400.0
   val t1    = f1.reciprocal
   val t2    = f2.reciprocal
   val tm    = t1 max t2
-  val d1    = 0.5
+  val d1    = 0.75
   val d2    = 0.1
-  val d0    = 0.0125
+  val d0    = 0.0125 / 2
   
   val n0    = 0.0001
   val n1    = 0.001
@@ -226,7 +257,7 @@ val panIn: GE = {
   val decay = (taLoNorm.linexp /* lin */(0, 1, d0, d1) +
                taHiNorm.linexp(0, 1, d0, d2)) * taGate
   
-  val gain = taLoNorm + 1
+  val gain = taLoNorm * 1.3 + 1
   
   CombN.ar(in, maxDelayTime = tm, delayTime = noise + time, 
     decayTime = decay) * gain
@@ -314,7 +345,9 @@ def mkVerbChan(chanIn: GE, post: Boolean = false): GE = {
 
 val verbL   = mkVerbChan(panL, post = false)
 val verbR   = mkVerbChan(panR)
-val verb0   = Seq(verbL \ 0, verbR \ 1): GE
+val verb0   = verbL * Seq( 0.0.dbamp, -6.0.dbamp) + 
+              verbR * Seq(-6.0.dbamp,  0.0.dbamp)
+// val verb0   = Seq(verbL \ 0, verbR \ 1): GE
 val verb    = verb0.tanh
 
 // ---- output ----
@@ -322,8 +355,8 @@ val verb    = verb0.tanh
 val numData = NumChannels(pr)
 if (MATRIX) {
   numData.poll(0, "matrix-size")
-  lonVals.poll(0, "longitudes")
-  latVals.poll(0, "latitudes")
+  // lonVals.poll(0, "longitudes")
+  // latVals.poll(0, "latitudes")
 }
 
 val sig     = verb / numData.sqrt
