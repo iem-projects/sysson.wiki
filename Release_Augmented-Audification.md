@@ -1,6 +1,6 @@
 # 'Augmented Audification' Sonification
 
-Template of the [[Release Workshop|ReleaseWorkshop]]. [[Download Template|data/Augmented-Audification.zip]]
+Template of the [[Release Workshop|ReleaseWorkshop]].<br>[[Download Template|data/Augmented-Audification.zip]].
 
 ## Description
 
