@@ -4,3 +4,7 @@ We walk through three sonification templates, paired with example data sets, as 
 - [[Augmented Audification|Release_Augmented-Audification]]
 - [[Resonant Rain|Release_Resonant-Rain]]
 - [[Pitch Layers|Release_Pitch-Layers]]
+
+All templates (without data files) are packaged here:
+
+:package: [[Download Template|data/Templates.zip]]
