@@ -1,6 +1,8 @@
 # 'Resonant Rain' Sonification
 
-Template of the [[Release Workshop|ReleaseWorkshop]].
+:back: [[Release Workshop|ReleaseWorkshop]]
+
+:package: [[Download Template|data/Resonant-Rain.zip]]
 
 ## Description
 
@@ -8,6 +10,15 @@ This sonification model produces an overall sound texture based on two different
 (time wise) variables. It was created for data centred around zero, i.e. anomaly data. The sound
 is that of a rain with resonant frequencies, whereby one variable controls the rain texture and
 the other controls the type of resonances.
+
+Depending on the combination of positive and negative excess of each variable, the following
+matrix of sound colours appears:
+
+|           |**--rain**              |**no rain**                |**++rain**            |
+|-----------|------------------------|---------------------------|----------------------|
+|**++reso** |dry bright metallic hail|bright metallic            |bright metallic shower|
+|**no reso**|dry 'hail'              |low intensity light drizzle|dense shower          |
+|**--reso** |dry tubular hail        |sonorous tubular           |dense tubular shower  |
 
 ### Controls
 
