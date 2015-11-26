@@ -22,7 +22,7 @@ matrix of sound colours appears:
 
 This is also illustrated in the following figure:
 
-<IMG ALT="Sound Quadrants" SRC="https://raw.githubusercontent.com/iem-projects/sysson.wiki/master/Icons/Resonant-Rain-quad.png" WIDTH="418">
+<IMG ALT="Sound Quadrants" SRC="https://raw.githubusercontent.com/wiki/iem-projects/sysson/Icons/Resonant-Rain-quad.png" WIDTH="418">
 
 Since the distribution of the anomaly data typically has a exponential decay to each side,
 the boost factor attempts to 'equalise' or 'linearise' this distribution, as indicated by
