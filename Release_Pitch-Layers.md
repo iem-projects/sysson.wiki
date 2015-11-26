@@ -1,6 +1,8 @@
 # 'Pitch Layers' Sonification
 
-Template of the [[Release Workshop|ReleaseWorkshop]].
+:back: [[Release Workshop|ReleaseWorkshop]]
+
+:package: [[Download Template|data/Pitch-Layers.zip]]
 
 ## Description
 
