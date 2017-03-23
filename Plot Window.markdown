@@ -12,8 +12,8 @@ The Plot Window is labeled with the name you gave the plot object in your [[work
 
 Following **functions** can be directly used at this window:
 
-| Function   			| Description|
-|:-------------:|:----------------------------- |------------|
+|Function|Description|
+|-------------|-----------------------------|------------|
 | Map Overlay 		| Overlays the plot with the earth's map.|
 | Palette	|Allows the selection of different coloure schemes.|
 | [[Icons/Icon_Target.png|width=30px]]|Receives a data matrix. |
