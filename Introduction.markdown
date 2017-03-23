@@ -19,7 +19,7 @@ Back to [[Table of Contents|Table of Contents]].
 
 #### The Start Window
 
-![SysSon_Startfenster](Icons\Start_running.png)
+![SysSon_Startfenster](Icons/Start_running.png)
 
 The audio system runs a realtime sound synthesis server based on the underlying computer music framework **[[SoundProcesses|Glossary]]**.
 
