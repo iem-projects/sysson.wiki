@@ -8,7 +8,7 @@ Back to [[Table of Contents|Table of Contents]].
 
 The Plot Window is labeled with the name you gave the plot object in your [[workspace|Introduction]].
 
-![](Icons/Plot Window.png)
+![](Icons/Plot%20Window.png)
 
 Following **functions** can be directly used at this window:
 
