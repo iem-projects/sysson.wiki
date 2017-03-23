@@ -6,7 +6,7 @@ Back to [[Table of Contents|Table of Contents]].
 
 ---
 
-## Rough Guide
+## Overview
 
 - Select the data source element [[Icons/Icon_DataSource.png|width=20px]] in your workspace
 - Click the eye button [[Icons/Icon_Eye.png|width=20px]] to get a detailed view

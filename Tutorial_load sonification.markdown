@@ -1,4 +1,4 @@
-#Sonification
+# Sonification
 
 This section describes how to use the Sonification Element.
 
@@ -6,7 +6,7 @@ Back to [[Table of Contents|Table of Contents]].
 
 ---
 
-##Rough Description
+## Overview
 
 - Add a sonification element [[Icons/Icon_Sonification.png|width=20px]] to the workspace by clicking the plus button [[Icons/Icon_Plus.png|width=20px]]
 - Give it a name
@@ -16,7 +16,7 @@ Back to [[Table of Contents|Table of Contents]].
 
 Have a look at the [[Sonification Examples|Table of Contents]] section to get an idea of working sonifications.
 
-##Detailed Description
+## Detailed Description
 
 Starting point for creating a **sonification** is the [[workspace|Introduction]] that is already filled with the data you want to sonify. Learn how to load data to your workspace [[here|Tutorial_load data]]. In the example below plots were already created. Learn how to create plots [[here|Tutorial_load plot]].
 

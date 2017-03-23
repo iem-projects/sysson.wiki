@@ -1,11 +1,12 @@
-#Loading Data into the Workspace
+# Loading Data into the Workspace
 
 This section describes how to load data sources into the Workspace.
 
 Back to [[Table of Contents|Table of Contents]].
 
 ---
-##Rough Description
+
+## Overview
 
 - Create new workspace by **File / New / Workspace**
 - Choose saving mode (*confluent, durable or in-memory*)
@@ -15,7 +16,7 @@ Back to [[Table of Contents|Table of Contents]].
 - Select containing folder of data source
 - Give it a name
 
-##Detailed Description
+## Detailed Description
 
 Click **File / New / Workspace** to start up with a new project. 
 

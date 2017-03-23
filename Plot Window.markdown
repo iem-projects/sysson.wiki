@@ -14,9 +14,9 @@ Following **functions** can be directly used at this window:
 
 |Function|Description|
 |--------|-----------|
-| Map Overlay 		| Overlays the plot with the earth's map.|
-| Palette	|Allows the selection of different coloure schemes.|
-| [[Icons/Icon_Target.png|width=30px]]|Receives a data matrix. |
+|Map&nbsp;Overlay | Overlays the plot with the earth's map.|
+|Palette | Allows the selection of different coloure schemes.|
+|[[Icons/Icon_Target.png|width=30px]]| Receives a data matrix. |
 |[[Icons/Icon_Plus.png|width=30px]]| Opens a drop-down list for dimension-region selection.
 |[[Icons/Icon_Minus.png|width=30px]]| Closes the chosen dimension-region selection.
 |`X-Axis`| Assigns the X-Axis of the plot to the corresponding dimension (paper-clip symbol).   |

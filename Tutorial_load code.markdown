@@ -1,4 +1,4 @@
-#Coding
+# Coding
 
 This section describes how to use the Synth Graph Code editor to create sonifications to your needs. 
 
@@ -6,7 +6,7 @@ Back to [[Table of Contents|Table of Contents]].
 
 ---
 
-##Rough Description
+## Overview
 
 - Open the sonification element in your workspace by clicking the eye button [[Icons/Icon_Eye.png|width=20px]]
 - Click the "Edit Synth Graph" button [[Icons/Icon_Edit_Code.png|width=20px]] in the sonification window
@@ -14,7 +14,7 @@ Back to [[Table of Contents|Table of Contents]].
 - `Apply` and `Compile` your code 
 - Watch the "Log Window" for error messages and hints
 
-##Detailed Description
+## Detailed Description
 
 Starting point for editing **code** is the sonification window you already created in the workspace. Learn how to create a sonification [[here|Tutorial_load sonification]].
 
