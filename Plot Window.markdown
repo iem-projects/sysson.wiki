@@ -3,7 +3,8 @@
 This section describes in detail the functionality of the Plot Window. To get hands-on have a look at the [["Getting Started"|Table of Contents]] section.
 
 Back to [[Table of Contents|Table of Contents]].
-___
+
+----
 
 The Plot Window is labeled with the name you gave the plot object in your [[workspace|Introduction]].
 
@@ -22,14 +23,14 @@ Following **functions** can be directly used at this window:
 |`Y-Axis`| Assigns the Y-Axis of the plot to the corresponding dimension (paper-clip symbol).|
 |[[Icons/Icon_Paper-Clip.png|width=30px]]| Receives `Y-Axis` and `X-Axis` assignments.
 
-#The Menu Bar
+# The Menu Bar
 
 This subsection describes the items in the Plot Window’s drop-down menu bar.
 
 The most items are the same as in [[The Start Window|Start Window]]. Additional ones are described as follows:
 
-##File
+## File
 
-###Close
+### Close
 
 Close the window.
