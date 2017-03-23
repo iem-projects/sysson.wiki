@@ -1,4 +1,4 @@
-#Icons#
+# Icons
 
 In this section an overview of the all appearing icons is given.
 
@@ -8,7 +8,7 @@ Back to [[Table of Contents|Table of Contents]].
 
 ---
 
-##Workspace##
+## Workspace
 
 | Icon		      	| Name   			| Description|
 |:-------------:		|:----------------------------- |------------|
@@ -39,7 +39,7 @@ Back to [[Table of Contents|Table of Contents]].
 |[[Icons/Icon_Tool.png|width=30px]]	| Attributes Editor 	|Displays inherent attributes of the selected element.|
 |[[Icons/Icon_Eye.png|width=30px]] 	| View Selected Element		| Opens the selected element for editing or having a detailed view on its content.|
 
-##Sonification##
+## Sonification
 
 | Icon		      	| Name   			| Description|
 |:-------------:		|:----------------------------- |------------|
@@ -53,7 +53,7 @@ Back to [[Table of Contents|Table of Contents]].
 |[[Icons/Icon_Hand.png|width=30px]] 		| Hand		| Indicates dimensions that have to be assigned to the paper-clip.|
 |[[Icons/Icon_Paper-Clip.png|width=30px]] 	| Paper-Clip		|Links dimensions indicated by the hand symbol. |
 
-##Synth Graph Code##
+## Synth Graph Code
 
 | Icon		      	| Name   			| Description|
 |:-------------:	|:----------------------------- |------------|
@@ -62,7 +62,7 @@ Back to [[Table of Contents|Table of Contents]].
 |[[Icons/Icon_Compile_green.png|width=70px]]	| Compile Success |Successful compiling of code.|
 |[[Icons/Icon_Compile_red.png|width=70px]] 	| Compile Fail	|Compiling of code failed.|
 
-##Sliders##
+## Sliders
 
 | Name	| Picture	  |Description|
 |:-----:|:---------------:|-----------|

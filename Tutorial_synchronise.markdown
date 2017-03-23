@@ -1,19 +1,20 @@
-#Synchronising Methods
+# Synchronising Methods
 
 This section describes ways of synchronising sliders within or between windows. They are intended to facilitate data input in the [[Sonification|Tutorial_load sonification]] and [[Plot|Tutorial_load plot]] Window.
 
 Back to [[Table of Contents|Table of Contents]].
 
 ---
-##Rough Description
+
+## Overview
 
 - Click one paper-clip symbol [[Icons/Icon_Paper-Clip.png|width=20px]] besides the slider 
 - Hold left mouse-button
 - Release the mouse-button above the paper-clip symbol of the slider you want to be synchronised
 
-##Detailed Description
+## Detailed Description
 
-###Example: Synchronising sliders within a window
+### Example: Synchronising sliders within a window
 
 This is an example of how to synchronise sliders in the Sonification Window. If you have multiple data streams appearing in your sonifiation tool you may wish to synchronise the sliders of equal relations (e.g. equal time regions etc.). 
 
