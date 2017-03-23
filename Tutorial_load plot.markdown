@@ -72,7 +72,7 @@ Assign the `Y-Axis` and `X-Axis` to the according dimension. In this case the Y-
 
 Click the `Y-Axis` button, keep the mousebutton pressed, drag the mousepointer over the paper-clip symbol  [[Icons/Icon_Paper-Clip.png|width=20px]] of the *lat* (latitude) and drop the Y-Axis here.
 
-![](Icons/Plot_X-axis.png =150x)
+[[Icons/Plot_X-axis.png|width=150x]]
 
 The according text will appear next to the paper-clip symbol when assignment was successfull.
 
