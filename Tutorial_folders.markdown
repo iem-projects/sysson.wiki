@@ -1,4 +1,4 @@
-#Folders
+# Folders
 
 This sections shows you how to use the folders in the Workspace to keep it organised.
 
@@ -6,12 +6,12 @@ Back to [[Table of Contents|Table of Contents]].
 
 ---
 
-##Rough Guide
+## Overview
 
 - Add a folder [[Icons/Icon_Folder.png|width=20px]] by clicking the plus button [[Icons/Icon_Plus.png|width=20px]]
 - Drag the desired data into the folder
 
-##Detailed Description
+## Detailed Description
 
 Starting point is the [[workspace|Introduction]] that is already filled with the data you want to process. Learn how to create a workspace [[here|Tutorial_load data]].
 

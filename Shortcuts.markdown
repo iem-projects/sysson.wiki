@@ -1,7 +1,8 @@
-
-##Shortcuts##
+## Shortcuts
 
 Back to [[Table of Contents|Table of Contents]].
+
+----
 
 | Window 	| Shortcut      	| Action       			|
 | ------------- |-------------:		|-----------------------------: |
