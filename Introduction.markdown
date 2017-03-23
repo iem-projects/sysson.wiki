@@ -4,7 +4,7 @@ The framework provides a rich application programming interface (API) which inte
 
 Back to [[Table of Contents|Table of Contents]].
 
-##Overview of the GUI
+## Overview of the GUI
 
 
 - The Start Window
@@ -15,23 +15,23 @@ Back to [[Table of Contents|Table of Contents]].
 - The Sonification Window
 - The Synth Graph Code Editor
 
-##Description
+## Description
 
-####The Start Window
+#### The Start Window
 
 ![SysSon_Startfenster](Icons\Start_running.png)
 
-The audio system runs a realtime sound synthesis server based on the underlying computer music framework [[**SoundProcesses**|Glossary]].
+The audio system runs a realtime sound synthesis server based on the underlying computer music framework **[[SoundProcesses|Glossary]]**.
 
 Visit [[The Start Window|Start Window]] for a detailed description of its functionality.
 
-####The Log Window
+#### The Log Window
 
 ![](Icons/Introduction_Log-Window.png)
 
 The Log Window displays the response of the interpreter such as results of code evaluation, various notifications, warnings and errors.
 
-####The Workspace
+#### The Workspace
 
 ![](Icons/Introduction_Workspace_filled.png)
 
@@ -40,15 +40,15 @@ the parametrised soniﬁcation instances.
 
 Learn more about workspaces [[here|Workspace Window]].
 
-####The Data Source Window
+#### The Data Source Window
 
 ![](Icons/Introduction_Data-Window.png)
 
-A **data source** is a collection of variables stored in an [[**HDF5**|Glossary]] or [[**NetCDF**|Glossary]] ﬁle.
+A **data source** is a collection of variables stored in an **[[HDF5|Glossary]]** or **[[NetCDF|Glossary]]** ﬁle.
 
 Learn more about Data Sources [[here|Data Source Window.markdown]].
 
-####The Plot Window
+#### The Plot Window
 
 ![](Icons/Introduction_Plot.png)
 
@@ -56,7 +56,7 @@ Standard **plot** objects can be created. They are stored with the workspace and
 
 Learn more about Plots [[here|Plot Window]].
 
-####The Sonification Window
+#### The Sonification Window
 
 ![](Icons/Introduction_Sonification.png)
 
@@ -64,7 +64,7 @@ A **soniﬁcation** object comprises of a sound function and a data and control 
 
 Learn more about Sonifications [[here|Sonification Window]].
 
-####The Synth Graph Code Editor
+#### The Synth Graph Code Editor
 
 
 ![](Icons/Introduction_Code-Editor.png)

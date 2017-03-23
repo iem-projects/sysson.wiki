@@ -1,5 +1,3 @@
-##Table of Contents
-
 * [[Introducing the GUI|Introduction]]
 * **Basic Features**
 	* [[The Start Window|Start Window]]
