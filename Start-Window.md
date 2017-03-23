@@ -1,9 +1,10 @@
-#The Start Window
+# The Start Window
 
 This section describes in detail the functionality of the Start Window.
 
 Back to [[Table of Contents|Table of Contents]].
-___
+
+----
 
 The Start Window is the first one to appear when starting the SysSon program and is labeled as "SysSon" including the currently used version number. 
 
@@ -21,59 +22,60 @@ The little icons in the lower right area of the window are related to the underl
 
 ---
 
-#The Menu Bar
+# The Menu Bar
 This subsection describes the items in the Start Window’s drop-down menu bar.
 
-##File
+## File
 
-###New
-**Workspace:** Opens a dialogue window for creating a new [[workspace|Introduction]].
+### New
 
-**Interpreter:** Opens a dialogue window for creating a new [[interpreter|Glossary]].
+- **Workspace:** Opens a dialogue window for creating a new [[workspace|Introduction]].
+- **Interpreter:** Opens a dialogue window for creating a new [[interpreter|Glossary]].
 
-###Convert
-**Spreadsheet To netCDF:** Opens a window for searching for a spreadsheet on your volume and converts it into the [[netCDF|Glossary]] format. Check out the section [[Advanced Features|Table of Contents]] for further information.
+### Convert
 
-###Open
+**Spreadsheet To NetCDF:** Opens a window for searching for a spreadsheet on your volume and converts it into the [[NetCDF|Glossary]] format. Check out the section [[Advanced Features|Table of Contents]] for further information.
+
+### Open
 
 Opens a dialogue window for opening an existing *workspace* by browsing for the belonging workspace folder on your volume.
 
-###Open Recent
+### Open Recent
 
 Opens a menu with the latest used project titles to allow fast selection of recent opened projects.
 
-###Exit
+### Exit
 
 Exit the program.
 
-##Edit
+## Edit
 
-###Options / Preferences
+### Options / Preferences
 
 Opens a window for [[setting preferences|Preferences]].
 
 ![](Icons/Start_Edit_Options.png)
 
-##Actions
+## Actions
 
 *Actions* is without any function in the Start Window.
 
 ##View
 
-**Show Log Window: ** Displays the [[Log Window|Introduction]] and brings it into the foreground.
+- **Show Log Window:** Displays the [[Log Window|Introduction]] and brings it into the foreground.
+- **Clear Log Window:** Clears the entries in the Log Window.
 
-**Clear Log Window: ** Clears the entries in the Log Window.
-
-##Window
+## Window
 
 *Window* is without any function in the Start Window.
 
-##Debug
+## Debug
 
-**Dump OSC: ** Not relevant for the use of SysSon.
+- **Dump OSC:** Not relevant for the use of SysSon.
+- **Debug Logging:** Not relevant for the use of SysSon.
 
-**Debug Logging: ** Not relevant for the use of SysSon.
+## Help
 
-##Help
-
-**About SysSon: ** Displays information about the current version of SysSon.
+- **About SysSon:** Displays information about the current version of SysSon.
+- **Online Documentation:** Opens the [[Table of Contents]] in the browser
+- **Report a Bug:** Jumps to the [issue tracker](https://github.com/iem-projects/sysson/issues) of SysSon, if you want to report a program malfunction.
