@@ -60,7 +60,7 @@ Opens a window for [[setting preferences|Preferences]].
 
 *Actions* is without any function in the Start Window.
 
-##View
+## View
 
 - **Show Log Window:** Displays the [[Log Window|Introduction]] and brings it into the foreground.
 - **Clear Log Window:** Clears the entries in the Log Window.

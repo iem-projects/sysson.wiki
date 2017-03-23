@@ -1,9 +1,10 @@
-#The Workspace Window
+# The Workspace Window
 
 This section describes in detail the functionality of the Workspace Window. To get hands-on have a look at the [["Getting Started"|Table of Contents]] section.
 
 Back to [[Table of Contents|Table of Contents]].
-___
+
+----
 
 The Workspace Window is labeled with the name you give when saving the project.
 
@@ -20,29 +21,31 @@ Following **functions** can be directly used at this window:
 
 
 
-#The Menu Bar
+# The Menu Bar
+
 This subsection describes the items in the Workspace Window’s drop-down menu bar.
 
 The most items are the same as in [[The Start Window|Start Window]]. Additional ones are described as follows:
 
-##File
+## File
 
-###Close
+### Close
 
-Close the window.
+Closes the window.
 
-##Edit
+## Edit
 
-###Undo
+### Undo
 
-Reverse the earlier action.
+Reverses the earlier action.
 
-###Duplicate
+### Duplicate
 
-Duplicates a selected object.
+Duplicates a selected object. For example, if you have created and parametrised a sonification object, you may wish to create a copy of it in order to preserve its current state and start tweaking a new variant of it.
 
-##Actions
+## Actions
 
-###Export Window as PDF
+### Export Window as PDF
 
-Exports the displayed window into a PDF (Portable Document Format). 
+Exports the displayed window into a PDF (Portable Document Format). This is mainly used for documentation purposes.
+
